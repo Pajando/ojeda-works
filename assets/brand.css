@@ -167,11 +167,23 @@ header.site .wrap{display:flex;flex-direction:row;align-items:center;justify-con
 .hcall:hover{background:#d93b06;color:#fff}
 .hbtn{border:1px solid rgba(255,255,255,.35);background:none;color:#fff;font:700 .78rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:.75rem 1rem;border-radius:999px;cursor:pointer}
 .hbtn:hover{background:rgba(255,255,255,.08)}
-.menu{position:fixed;inset:0;z-index:50;background:rgba(8,8,9,.97);display:none;flex-direction:column;align-items:center;justify-content:center;gap:.35rem;padding:2rem;overflow:auto}
+.menu{position:fixed;inset:0;z-index:50;background:#0c0c0d;display:none;flex-direction:column;align-items:center;justify-content:center;gap:.6rem;padding:4.5rem 1.25rem 2rem;overflow:auto}
 .menu.open{display:flex}
-.menu a{color:#fff;text-decoration:none;font:800 clamp(1.4rem,5vw,2.2rem)/1.25 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:.25rem .5rem;text-align:center}
-.menu a:hover{color:#ecc98a}
-.menu .close{position:absolute;top:14px;right:14px;border:1px solid rgba(255,255,255,.35);background:none;color:#fff;font:700 .78rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:.8rem 1rem;border-radius:999px;cursor:pointer}
+.menu a{display:block;width:min(420px,100%);box-sizing:border-box;background:#1d1d21;border:1px solid #303036;border-radius:14px;color:#fff;text-decoration:none;font:800 clamp(1.05rem,4.2vw,1.35rem)/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.05em;text-transform:uppercase;padding:1rem 1.1rem;text-align:center;transition:background .15s,border-color .15s,transform .1s}
+.menu a:hover{background:#2a2a30;border-color:#ecc98a;color:#ecc98a}
+.menu a:active{transform:scale(.98)}
+.menu a.homelink{background:#26262b}
+.menu .close{position:absolute;top:14px;right:14px;border:1px solid rgba(255,255,255,.35);background:#1d1d21;color:#fff;font:700 .78rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:.8rem 1rem;border-radius:999px;cursor:pointer}
+.showreel .reels{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.2rem}
+.reel{margin:0;background:#1d1d21;border:1px solid #303036;border-radius:16px;overflow:hidden}
+.reel video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
+.reel figcaption{padding:.8rem 1rem 1rem;display:flex;flex-direction:column;gap:.2rem}
+.reel figcaption span{color:var(--dim);font-size:.92rem}
+@media (max-width:640px){.showreel .reels{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.5rem}.reel{scroll-snap-align:center}}
+header.site .crumb{border-top:1px solid var(--line);background:rgba(20,20,22,.9)}
+header.site .crumb .wrap{padding:.35rem 1.25rem;justify-content:flex-start}
+header.site .crumb a{color:var(--dim);text-decoration:none;font-weight:700;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase}
+header.site .crumb a:hover{color:#fff}
 @media (max-width:420px){.hcall{font-size:.72rem;padding:.65rem .8rem}.mark .word{font-size:1rem}}
 /* hero + answer */
 .hero{padding:3.5rem 0 2rem}

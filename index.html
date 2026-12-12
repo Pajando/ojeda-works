@@ -314,12 +314,22 @@ a.card:hover{transform:translateY(-3px);border-color:rgba(236,201,138,.5)}
  ]
 }
 </script>
+<style id="menutiles">
+.menu{position:fixed;inset:0;z-index:50;background:#0c0c0d;display:none;flex-direction:column;align-items:center;justify-content:center;gap:.6rem;padding:4.5rem 1.25rem 2rem;overflow:auto}
+.menu.open{display:flex}
+.menu a{display:block;width:min(420px,100%);box-sizing:border-box;background:#1d1d21;border:1px solid #303036;border-radius:14px;color:#fff;text-decoration:none;font:800 clamp(1.05rem,4.2vw,1.35rem)/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.05em;text-transform:uppercase;padding:1rem 1.1rem;text-align:center;transition:background .15s,border-color .15s,transform .1s}
+.menu a:hover{background:#2a2a30;border-color:#ecc98a;color:#ecc98a}
+.menu a:active{transform:scale(.98)}
+.menu a.homelink{background:#26262b}
+.menu{z-index:40}
+</style>
 </head>
 <body>
 <a class="callbtn" href="contact.html">Free 15-min call</a>
 <button class="menubtn" id="menubtn" aria-expanded="false" aria-controls="menu">Menu</button>
 <nav class="menu" id="menu" aria-label="Main menu">
   <button class="close" id="menuclose">Close</button>
+  <a href="index.html" class="homelink">Home</a>
   <a href="contact.html">Book a free call</a>
   <a href="video.html">Video</a>
   <a href="web-development.html">Websites</a>

@@ -8,7 +8,7 @@
 <meta name="description" content="Video for local businesses in Napa and the Bay Area: explainers, short ads and social video built around one true point, made by one person, in English or Spanish.">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/brand.css?v=20261212">
+<link rel="stylesheet" href="assets/brand.css?v=20261213">
 <link rel="canonical" href="https://ojedaworks.com/video.html">
 <link rel="alternate" hreflang="en" href="https://ojedaworks.com/video.html">
 <link rel="alternate" hreflang="es" href="https://ojedaworks.com/servicios-video.html">
@@ -251,9 +251,11 @@
     <a class="mark" href="index.html"><span class="word">Ojeda Works</span></a>
     <div class="hactions"><a class="hcall" href="contact.html">Free 15-min call</a><button class="hbtn" id="menubtn" aria-expanded="false" aria-controls="menu">Menu</button></div>
   </div>
+  <div class="crumb"><div class="wrap"><a href="index.html">&larr; Home</a></div></div>
 </header>
 <nav class="menu" id="menu" aria-label="Main menu">
   <button class="close" id="menuclose">Close</button>
+  <a href="index.html" class="homelink">Home</a>
   <a href="contact.html">Book a free call</a>
   <a href="video.html">Video</a>
   <a href="web-development.html">Websites</a>
@@ -281,6 +283,14 @@
     <ul class="plain"><li><strong>Explainer and brand video:</strong> the "here is what we do and why it matters" piece.</li><li><strong>Short-form ads:</strong> made for the platform they will run on, not a long video squeezed to fit.</li><li><strong>Social and marketing content:</strong> a steady flow of posts, including AI-assisted video where it saves time without making the result feel fake.</li><li><strong>Editing and post:</strong> cutting footage you already have into something that keeps people watching.</li></ul>
   </div>
 </section>
+<section id="work" class="showreel" aria-labelledby="work-h">
+  <div class="wrap">
+    <h2 id="work-h">See the work</h2>
+    <p class="answer">Three real examples made to stop the scroll. Silent here; on social they carry music.</p>
+    <div class="reels"><figure class="reel"><video muted loop playsinline preload="none" poster="assets/video/car-video-sample-poster.jpg" aria-label="A truck made to stop the scroll"><source src="assets/video/car-loop.mp4" type="video/mp4"></video><figcaption><strong>Car lot video</strong><span>A truck made to stop the scroll</span></figcaption></figure><figure class="reel"><video muted loop playsinline preload="none" poster="assets/video/captions-local-first-poster.jpg" aria-label="Big words that move with the voice"><source src="assets/video/captions-local-first.mp4" type="video/mp4"></video><figcaption><strong>Captions video</strong><span>Big words that move with the voice</span></figcaption></figure><figure class="reel"><video muted loop playsinline preload="none" poster="assets/video/captions-wineries-poster.jpg" aria-label="Text behind the speaker, with depth"><source src="assets/video/captions-wineries.mp4" type="video/mp4"></video><figcaption><strong>Captions video</strong><span>Text behind the speaker, with depth</span></figcaption></figure></div>
+  </div>
+</section>
+<script>(function(){var v=document.querySelectorAll('.reel video');if(!('IntersectionObserver' in window)){return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.play().catch(function(){})}else{e.target.pause()}})},{threshold:.4});v.forEach(function(x){io.observe(x)});})();</script>
 <section class="car-promo" aria-labelledby="car-promo-h">
   <div class="wrap">
     <div class="card">
