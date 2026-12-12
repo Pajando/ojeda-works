@@ -37,8 +37,8 @@ body.scrolling .lights,body.scrolling #words span,body.scrolling .gold span{anim
 @keyframes driftc{0%{transform:translateX(-4%) scaleY(.9);opacity:.45}50%{opacity:1}100%{transform:translateX(4.5%) scaleY(1.08);opacity:.6}}
 @keyframes drift{from{transform:translateX(-1.5%) scaleY(.96);opacity:.7}to{transform:translateX(1.5%) scaleY(1.04);opacity:1}}
 #words,.second{position:absolute;z-index:2;left:0;right:0;margin:0;font-weight:600;text-transform:uppercase;text-align:center;color:#fff;text-shadow:0 .03em .3em rgba(0,0,0,.75)}
-#words{top:5%;font-weight:800;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.08;letter-spacing:.03em;padding-left:.03em;font-size:min(11vw,16vh);animation:arrive 1.6s ease both}
-.portrait #words{top:7%;font-size:min(21vw,11.5vh)}
+#words{top:5%;font-weight:800;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.08;letter-spacing:.03em;padding-left:.03em;font-size:min(14vw,21vh);animation:arrive 1.6s ease both}
+.portrait #words{top:7%;font-size:min(23vw,12.5vh)}
 .portrait #words span{display:block}
 /* one column, one even gap between every piece, so nothing can crowd or overlap */
 .copy{position:absolute;z-index:3;left:0;right:0;top:5%;display:flex;flex-direction:column;align-items:center;gap:min(4.2vh,4.2vw)}
@@ -118,6 +118,16 @@ a.card:hover{transform:translateY(-3px);border-color:rgba(236,201,138,.5)}
 .glance div{border-top:1px solid var(--line);padding-top:.7rem}
 .glance dt{color:var(--gold);font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.2rem}
 .glance dd{margin:0;color:var(--ink)}
+.lead,.cta{transition:opacity .9s ease}.lead{position:absolute;z-index:6;left:0;right:0;top:57%;text-align:center;padding:0 7vw;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;text-shadow:0 2px 14px rgba(0,0,0,.8);pointer-events:none}.lead b{display:block;font-size:clamp(1.5rem,6.4vw,2.6rem);font-weight:800;line-height:1.1;text-transform:uppercase}.lead span{display:block;margin-top:.7em;font-size:clamp(.95rem,3.8vw,1.25rem);font-weight:600;color:#f3d28a;line-height:1.35}
+.callbtn{position:fixed;z-index:30;top:max(14px,env(safe-area-inset-top));left:14px;background:#c53000;color:#fff;text-decoration:none;font:700 .78rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;letter-spacing:.06em;padding:.8rem 1rem;border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+.callbtn:hover{background:#d93b06}
+.site section{padding:clamp(2.5rem,7vw,4.5rem) 0}
+.pills{list-style:none;margin:1.2rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+.pills a{display:inline-block;border:1px solid rgba(236,201,138,.45);border-radius:999px;padding:.55rem 1.1rem;text-decoration:none;font-weight:700;color:var(--gold)}
+.pills a:hover{background:rgba(236,201,138,.12)}
+.bigbtn{font-size:1.15rem;padding:1.1rem 1.8rem}
+.smallnote{color:var(--dim);font-size:.95rem;margin-top:.4rem}
+.footlinks{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin:0 0 1rem}
 .js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .js .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
@@ -259,22 +269,6 @@ a.card:hover{transform:translateY(-3px);border-color:rgba(236,201,138,.5)}
     },
     {
      "@type": "Question",
-     "name": "¿Cuál es la relación entre Ojeda Works y Answer Optimization Audit?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "El audit es como te enteras si la IA recomienda tu negocio y qué se lo impide. Fue lo primero y ya está funcionando. Ojeda Works es el nombre sobre el audit y sobre el video, la web, el contenido y los anuncios que arreglan lo que el audit encuentra."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Usan reseñas falsas o estadísticas inventadas?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. No hay reseñas fabricadas, ni números inventados, ni credenciales prestadas. Si algo está en este sitio, es verdad y lo puedes comprobar."
-     }
-    },
-    {
-     "@type": "Question",
      "name": "¿Qué cambia al trabajar con una sola persona en vez de una agencia?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -304,9 +298,11 @@ a.card:hover{transform:translateY(-3px);border-color:rgba(236,201,138,.5)}
 </script>
 </head>
 <body>
+<a class="callbtn" href="contacto.html">Llamada gratis de 15 min</a>
 <button class="menubtn" id="menubtn" aria-expanded="false" aria-controls="menu">Men&uacute;</button>
 <nav class="menu" id="menu" aria-label="Men&uacute; principal">
   <button class="close" id="menuclose">Cerrar</button>
+  <a href="contacto.html">Agendar llamada gratis</a>
   <a href="video.html">Video</a>
   <a href="web-development.html">Web</a>
   <a href="content-social.html">Contenido</a>
@@ -338,87 +334,41 @@ a.card:hover{transform:translateY(-3px);border-color:rgba(236,201,138,.5)}
     <p class="say">Tu historia, en todas partes.<span class="bl" style="display:inline-block;width:0;height:0"></span></p>
     <p class="verbs"><span>Captura</span><i>&middot;</i><span>Edita</span><i>&middot;</i><span>Difunde</span></p>
     </div>
-    <a class="cta" href="contacto.html">Consigue m&aacute;s clientes. Escr&iacute;bele a Alejandro.</a>
+    <div class="lead" aria-hidden="true"><b>Tu historia, en todas partes.</b><span>Video, p&aacute;ginas web, contenido y publicidad para negocios locales de Napa.</span></div>
+    <a class="cta" href="contacto.html">Agenda una llamada gratis de 15 minutos</a>
     <p class="sr">Ojeda Works: video, desarrollo web, contenido y redes, y publicidad para negocios locales de Napa y el Bay Area, en espa&ntilde;ol y en ingl&eacute;s.</p>
   </div>
 </div>
 
 <div class="site" id="after">
-<section class="intro" id="que-hacemos" aria-labelledby="h-what-we-do">
+<section class="intro" id="what-we-do" aria-labelledby="h-what-we-do">
   <div class="wrap rv">
     <span class="eyebrow">Napa y el Bay Area &middot; Espa&ntilde;ol e ingl&eacute;s</span>
     <h2 id="h-what-we-do">&iquest;Qu&eacute; hace Ojeda Works?</h2>
-    <p class="answer">Ojeda Works hace el video, las p&aacute;ginas web, el contenido y la publicidad que ayudan a los negocios locales de Napa y el Bay Area a que los encuentren y les llamen. Una sola persona, Alejandro Ojeda, lo hace todo, de principio a fin, en espa&ntilde;ol o en ingl&eacute;s.</p>
-    <p class="lede">Hoy hay gente busc&aacute;ndote. Que te encuentre f&aacute;cil.</p>
-    <p><a class="btn" href="contacto.html">Escr&iacute;bele a Alejandro</a><a class="btn ghost" href="https://aoaudit.com/es.html" target="_blank" rel="noopener">Revisi&oacute;n gratis de tu p&aacute;gina</a></p>
+    <p class="answer">Ojeda Works hace el video, las p&aacute;ginas web, el contenido y la publicidad que ayudan a los negocios locales de Napa y el Bay Area a que los encuentren y les llamen. Una sola persona, Alejandro Ojeda, lo hace todo, en espa&ntilde;ol o en ingl&eacute;s.</p>
+    <p><a class="btn bigbtn" href="contacto.html">Agenda una llamada gratis de 15 minutos</a></p>
   </div>
 </section>
 
-<section class="tint" id="resumen" aria-labelledby="h-glance">
+<section class="tint steps" id="the-call" aria-labelledby="h-call">
+  <div class="wrap">
+    <h2 id="h-call" class="rv">&iquest;Qu&eacute; pasa en la llamada gratis de 15 minutos?</h2>
+    <p class="answer rv">Es gratis. Le cuentas a Alejandro qu&eacute; no est&aacute; funcionando, y &eacute;l te dice, en palabras claras, lo que m&aacute;s te est&aacute; costando clientes.</p>
+    <div class="grid"><div class="card rv"><span class="num">1</span><h3>Escoge un horario.</h3><p>Quince minutos, gratis, cuando te quede bien.</p></div><div class="card rv"><span class="num">2</span><h3>Cu&eacute;ntame qu&eacute; no est&aacute; funcionando.</h3><p>Le llega directo a Alejandro, la persona que hace el trabajo.</p></div><div class="card rv"><span class="num">3</span><h3>Recibe una respuesta clara.</h3><p>Te digo qu&eacute; est&aacute; fallando antes de construir nada. Despu&eacute;s t&uacute; decides.</p></div></div>
+    <p class="rv" style="margin-top:1.5rem"><a class="btn" href="contacto.html">Agenda una llamada gratis de 15 minutos</a></p>
+  </div>
+</section>
+
+<section id="services" aria-labelledby="h-fix">
   <div class="wrap rv">
-    <h2 id="h-glance">Ojeda Works en resumen</h2>
-    <dl class="glance">
-      <div><dt>Negocio</dt><dd>Ojeda Works</dd></div>
-      <div><dt>Ubicaci&oacute;n</dt><dd>Napa, CA</dd></div>
-      <div><dt>Atiende a</dt><dd>Negocios locales de Napa y el Bay Area</dd></div>
-      <div><dt>Servicios</dt><dd>Video, desarrollo web, contenido y redes, publicidad</dd></div>
-      <div><dt>Idiomas</dt><dd>Espa&ntilde;ol e ingl&eacute;s</dd></div>
-      <div><dt>A cargo</dt><dd>Alejandro Ojeda</dd></div>
-      <div><dt>Revisi&oacute;n gratis</dt><dd><a href="https://aoaudit.com/es.html" target="_blank" rel="noopener">Answer Optimization Audit (aoaudit.com)</a></dd></div>
-      <div><dt>Contacto</dt><dd><a href="mailto:alejandro@ojedaworks.com">alejandro@ojedaworks.com</a></dd></div>
-    </dl>
+    <h2 id="h-fix">&iquest;Qu&eacute; puede arreglar Ojeda Works?</h2>
+    <p class="answer">Ojeda Works hace video, p&aacute;ginas web, contenido y redes, y publicidad para negocios locales de Napa y el Bay Area. Alejandro empieza por lo que m&aacute;s clientes te est&aacute; costando.</p>
+    <ul class="pills"><li><a href="video.html">Video</a></li><li><a href="web-development.html">Desarrollo web</a></li><li><a href="content-social.html">Contenido y redes</a></li><li><a href="advertising.html">Publicidad</a></li></ul>
+    <p class="smallnote">P&aacute;ginas en ingl&eacute;s.</p>
   </div>
 </section>
 
-<section id="servicios" aria-labelledby="h-services">
-  <div class="wrap">
-    <h2 id="h-services" class="rv">&iquest;Qu&eacute; servicios ofrece Ojeda Works?</h2>
-    <p class="answer rv">Ojeda Works ofrece cuatro servicios: video, desarrollo web, contenido y redes, y publicidad. Empieza por lo que m&aacute;s te urge. Una sola persona hace el trabajo, en espa&ntilde;ol o en ingl&eacute;s.</p>
-    <div class="grid">
-      <a class="card rv" href="video.html"><span class="tag">Video</span><h3>&iquest;Qu&eacute; recibo con el video?</h3><p>La gente pasa de largo frente a negocios como el tuyo. Recibes video que les da una raz&oacute;n para parar, acordarse de ti y llamar.</p><span class="more">Ver video (p&aacute;gina en ingl&eacute;s) &rarr;</span></a>
-      <a class="card rv" href="web-development.html"><span class="tag">Web</span><h3>&iquest;Qu&eacute; recibo con el desarrollo web?</h3><p>Tu sitio existe pero los clientes no entienden qu&eacute; haces. Recibes un sitio claro para la gente, y que Google y la IA pueden leer con claridad.</p><span class="more">Ver desarrollo web (p&aacute;gina en ingl&eacute;s) &rarr;</span></a>
-      <a class="card rv" href="content-social.html"><span class="tag">Contenido</span><h3>&iquest;Qu&eacute; recibo con contenido y redes?</h3><p>Las publicaciones que nadie ve no traen a nadie. Recibes publicaciones que responden lo que tus clientes de verdad preguntan.</p><span class="more">Ver contenido (p&aacute;gina en ingl&eacute;s) &rarr;</span></a>
-      <a class="card rv" href="advertising.html"><span class="tag">Publicidad</span><h3>&iquest;Qu&eacute; recibo con la publicidad?</h3><p>La gente pregunta y aparece alguien m&aacute;s. Recibes anuncios frente a la persona que pregunta, justo cuando pregunta.</p><span class="more">Ver publicidad (p&aacute;gina en ingl&eacute;s) &rarr;</span></a>
-    </div>
-  </div>
-</section>
-
-<section class="tint steps" id="como-funciona" aria-labelledby="h-how">
-  <div class="wrap">
-    <h2 id="h-how" class="rv">&iquest;C&oacute;mo es trabajar con Ojeda Works?</h2>
-    <p class="answer rv">Mandas un correo, me cuentas qu&eacute; no est&aacute; funcionando, y la misma persona lo construye y lo entrega. No hay formulario ni gerente de cuenta.</p>
-    <div class="grid">
-      <div class="card rv"><span class="num">1</span><h3>Mandas un correo.</h3><p>Le llega directo a Alejandro, la persona que hace el trabajo. Sin formulario, sin gerente de cuenta.</p></div>
-      <div class="card rv"><span class="num">2</span><h3>Me cuentas qu&eacute; no est&aacute; funcionando.</h3><p>Te digo claro qu&eacute; est&aacute; fallando, antes de construir nada.</p></div>
-      <div class="card rv"><span class="num">3</span><h3>Lo recibes hecho y entregado.</h3><p>La misma persona lo hace de principio a fin, y t&uacute; explicas tu negocio una sola vez.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="herramientas" aria-labelledby="h-tools">
-  <div class="wrap">
-    <h2 id="h-tools" class="rv">&iquest;Hay herramientas gratis para negocios locales?</h2>
-    <p class="answer rv">S&iacute;. Ojeda Works tiene tres herramientas gratis: una para calcular tu presupuesto de marketing, otra para calcular cu&aacute;nto cuesta un sitio web y un generador de cartel con c&oacute;digo QR para rese&ntilde;as. Funcionan en tu navegador, no piden correo y nada de lo que escribas se env&iacute;a a ning&uacute;n lado.</p>
-    <div class="grid">
-      <a class="card rv" href="marketing-budget-calculator.html"><h3>Presupuesto de marketing</h3><p>&iquest;No sabes cu&aacute;nto gastar? Recibes rangos de presupuesto honestos seg&uacute;n tus ventas y tu meta, y cu&aacute;ntos clientes al mes tiene que traerte para recuperar lo que inviertes.</p><span class="more">Usar la herramienta (p&aacute;gina en ingl&eacute;s) &rarr;</span></a>
-      <a class="card rv" href="website-cost-calculator.html"><h3>Costo del sitio web</h3><p>&iquest;Te da miedo que te salgan con un precio loco? Ves cu&aacute;nto cuesta de verdad un sitio, hecho por ti, por un freelancer o por una agencia, desde una p&aacute;gina hasta una tienda en l&iacute;nea.</p><span class="more">Usar la herramienta (p&aacute;gina en ingl&eacute;s) &rarr;</span></a>
-      <a class="card rv" href="codigo-qr-para-resenas-de-google.html"><h3>C&oacute;digo QR para rese&ntilde;as</h3><p>&iquest;Tus clientes contentos se van sin dejar rese&ntilde;a? Recibes un cartel para imprimir con "escanea y d&eacute;janos tu rese&ntilde;a" para el mostrador. Sin registro, sin marca de agua.</p><span class="more">Hacer el cartel &rarr;</span></a>
-    </div>
-    <p class="rv" style="margin-top:1.5rem">&iquest;No sabes qui&eacute;n deber&iacute;a hacer tu marketing? <a href="quien-deberia-hacer-mi-marketing.html">Compara tus opciones lado a lado &rarr;</a></p>
-    <p class="rv">&iquest;Tienes otro problema? <a href="guias.html">Mira todas las gu&iacute;as gratis, por tema &rarr;</a></p>
-  </div>
-</section>
-
-<section class="tint" id="revision-ia" aria-labelledby="h-check">
-  <div class="wrap rv">
-    <span class="eyebrow">Lo sabes en como 60 segundos</span>
-    <h2 id="h-check">&iquest;Puede la IA leer mi p&aacute;gina web?</h2>
-    <p class="answer">Lo sabes gratis en como 60 segundos. Pones tu p&aacute;gina y tu correo, y recibes tu resultado de lo que Google y la IA pueden leer en tu p&aacute;gina, m&aacute;s tu lista de qu&eacute; arreglar por correo.</p>
-    <p><a class="btn" href="https://aoaudit.com/es.html" target="_blank" rel="noopener">Revisa mi p&aacute;gina. Gratis.</a></p>
-  </div>
-</section>
-
-<section id="quien" aria-labelledby="h-about">
+<section class="tint" id="about" aria-labelledby="h-about">
   <div class="wrap founder-grid">
     <div class="rv">
       <h2 id="h-about">&iquest;Qui&eacute;n hace el trabajo en Ojeda Works?</h2>
@@ -429,15 +379,13 @@ a.card:hover{transform:translateY(-3px);border-color:rgba(236,201,138,.5)}
   </div>
 </section>
 
-<section class="tint" id="preguntas" aria-labelledby="h-faq">
+<section id="faq" aria-labelledby="h-faq">
   <div class="wrap">
     <h2 id="h-faq" class="rv">Preguntas frecuentes</h2>
     <div class="rv" style="margin-top:1.5rem">
 <div class="qa"><h3>¿Qué es Ojeda Works?</h3><div class="ans"><p>Recibes un solo lugar para lo que trae clientes: video, desarrollo web, contenido y redes, y publicidad. Una sola persona lo hace todo. También incluye una revisión gratis de si Google y la IA pueden leer tu página.</p></div></div>
 <div class="qa"><h3>¿Esto me va a poner en el primer lugar de Google?</h3><div class="ans"><p>No, y ten cuidado con quien te diga que sí. La página de ayuda de Google dice que no hay forma de pedir ni pagar por un mejor lugar en los resultados locales. Dependen sobre todo de qué tan relevante eres, la distancia y qué tan conocido es tu negocio. Nadie te puede prometer un lugar. Lo que recibes es el trabajo que te da una oportunidad real: un sitio claro, un perfil de Google al día y contenido que responde lo que preguntan los clientes.</p>
         <p class="src">Fuente: <a href="https://support.google.com/business/answer/7091" target="_blank" rel="noopener">Ayuda de Google Business Profile, "Cómo mejorar tu posición en las búsquedas locales de Google"</a></p></div></div>
-<div class="qa"><h3>¿Cuál es la relación entre Ojeda Works y Answer Optimization Audit?</h3><div class="ans"><p>El audit es como te enteras si la IA recomienda tu negocio y qué se lo impide. Fue lo primero y ya está funcionando. Ojeda Works es el nombre sobre el audit y sobre el video, la web, el contenido y los anuncios que arreglan lo que el audit encuentra.</p></div></div>
-<div class="qa"><h3>¿Usan reseñas falsas o estadísticas inventadas?</h3><div class="ans"><p>No. No hay reseñas fabricadas, ni números inventados, ni credenciales prestadas. Si algo está en este sitio, es verdad y lo puedes comprobar.</p></div></div>
 <div class="qa"><h3>¿Qué cambia al trabajar con una sola persona en vez de una agencia?</h3><div class="ans"><p>No esperas una cadena de aprobaciones y no explicas tu negocio dos veces. En mi experiencia, eso se traduce en respuestas directas y entregas más rápidas, y un trabajo parejo porque una sola persona tiene todo el panorama. Muchos negocios pequeños terminan pasando de un gerente de cuenta a un diseñador junior y a un freelancer que no se hablan entre sí. Aquí, quien entiende tu negocio es quien lo construye.</p></div></div>
 <div class="qa"><h3>¿Atienden en español?</h3><div class="ans"><p>Sí, completamente. Puedes escribir en español y te contesta en español la misma persona que hace el trabajo. Tu contenido, tu sitio y tus campañas se escriben en español desde el principio, no los pasamos por un traductor automático.</p></div></div>
 <div class="qa"><h3>¿Con quién trabaja Ojeda Works?</h3><div class="ans"><p>Ojeda Works trabaja con negocios locales de Napa y el Bay Area. Puedes escribir en español o en inglés, y Alejandro Ojeda, la persona que hace el trabajo, te contesta él mismo.</p></div></div>
@@ -445,18 +393,27 @@ a.card:hover{transform:translateY(-3px);border-color:rgba(236,201,138,.5)}
   </div>
 </section>
 
-<section class="final" id="contacto" aria-labelledby="h-start">
+<section class="final" id="contact" aria-labelledby="h-start">
   <div class="wrap rv">
     <h2 id="h-start">&iquest;C&oacute;mo empiezo?</h2>
-    <p class="answer">Manda un correo a alejandro@ojedaworks.com. Alejandro te contesta &eacute;l mismo, y recibes una respuesta clara de qu&eacute; no est&aacute; funcionando antes de construir nada.</p>
-    <p><a class="btn" href="contacto.html">Escr&iacute;bele a Alejandro</a><a class="btn ghost" href="https://aoaudit.com/es.html" target="_blank" rel="noopener">Revisi&oacute;n gratis de tu p&aacute;gina</a></p>
+    <p class="answer" style="margin-left:auto;margin-right:auto">Agenda una llamada gratis de 15 minutos, o manda un correo a alejandro@ojedaworks.com. Alejandro te contesta &eacute;l mismo.</p>
+    <p><a class="btn bigbtn" href="contacto.html">Agenda una llamada gratis de 15 minutos</a></p>
+    <p class="smallnote">&iquest;Prefieres escribir? Manda un correo a <a href="mailto:alejandro@ojedaworks.com">alejandro@ojedaworks.com</a></p>
+  </div>
+</section>
+
+<section class="tint" id="at-a-glance" aria-labelledby="h-glance">
+  <div class="wrap">
+    <h2 id="h-glance" style="font-size:clamp(1.3rem,3.4vw,1.8rem)">Ojeda Works en resumen</h2>
+    <dl class="glance"><div><dt>Negocio</dt><dd>Ojeda Works</dd></div><div><dt>Ubicaci&oacute;n</dt><dd>Napa, CA</dd></div><div><dt>Atiende a</dt><dd>Negocios locales de Napa y el Bay Area</dd></div><div><dt>Servicios</dt><dd>Video, desarrollo web, contenido y redes, publicidad</dd></div><div><dt>Idiomas</dt><dd>Espa&ntilde;ol e ingl&eacute;s</dd></div><div><dt>A cargo</dt><dd>Alejandro Ojeda</dd></div><div><dt>Contacto</dt><dd><a href="mailto:alejandro@ojedaworks.com">alejandro@ojedaworks.com</a></dd></div></dl>
+    <p style="margin-top:1.5rem"><strong>Herramientas gratis (sin correo):</strong> <a href="marketing-budget-calculator.html">Presupuesto de marketing</a> &middot; <a href="website-cost-calculator.html">Costo del sitio web</a> &middot; <a href="codigo-qr-para-resenas-de-google.html">C&oacute;digo QR para rese&ntilde;as</a></p>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
     <div>&copy; 2026 Ojeda Works. Napa, CA.</div>
-    <div><a href="mailto:alejandro@ojedaworks.com">alejandro@ojedaworks.com</a> &middot; <a href="guias.html">Gu&iacute;as</a> &middot; <a href="privacidad.html">Privacidad</a> &middot; <a href="terminos.html">T&eacute;rminos</a> &middot; <a href="index.html">English</a></div>
+    <div class="footlinks"><a href="marketing-budget-calculator.html">Herramientas gratis</a><a href="https://aoaudit.com/es.html">Revisi&oacute;n gratis de tu p&aacute;gina</a><a href="guias.html">Gu&iacute;as</a><a href="privacidad.html">Privacidad</a><a href="terminos.html">T&eacute;rminos</a><a href="index.html">English</a></div>
   </div>
 </footer>
 </div>
@@ -500,7 +457,7 @@ a.card:hover{transform:translateY(-3px);border-color:rgba(236,201,138,.5)}
     low.style.top = sayTop + 'px';
     copy.style.transform = 'none'; copy.style.top = '0px';
     var ch = copy.offsetHeight, g = parseFloat(getComputedStyle(copy).rowGap) || 0;
-    var s = Math.min(1, (sayTop - vh * .03) / (ch + g));
+    var s = Math.min(1, (sayTop - Math.max(vh * .03, portrait ? 68 : 0)) / (ch + g));
     var top = sayTop - (ch + g) * s;
     copy.style.top = top + 'px'; copy.style.transform = 'scale(' + s + ')';
     dropFrom = top + (gold.offsetTop + gold.offsetHeight) * s + 40;
@@ -530,9 +487,11 @@ a.card:hover{transform:translateY(-3px);border-color:rgba(236,201,138,.5)}
     g1.style.transform = 'translateY(' + (-(1 - gk) * dropFrom) + 'px)';
     var sk = calm ? 1 : clamp((p - .84) / .1); say.style.opacity = sk; say.style.transform = 'translateY(' + (1 - sk) * vh * .03 + 'px)';
     var vk = calm ? 1 : clamp((p - .88) / .08); document.querySelector('.verbs').style.opacity = vk;
-    var a = calm ? 1 : clamp((p - .91) / .09);
-    cta.style.opacity = a; cta.style.visibility = a ? 'visible' : 'hidden';
+    var ld = document.querySelector('.lead'); ld.style.opacity = (calm || window.__intro) ? (calm ? 1 : 1 - clamp(p / .1)) : 0;
+    cta.style.opacity = (calm || window.__intro || p > .02) ? 1 : 0; cta.style.visibility = 'visible';
   }
+  /* name lands first; the tagline and the button follow about 3 seconds later */
+  setTimeout(function(){ window.__intro = true; draw(true); }, 3000);
   function tick(t){
     var step = 1 - Math.pow(.84, Math.min(250, t - last) / 16.7); last = t;
     if (length) {
