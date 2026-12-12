@@ -492,7 +492,7 @@ a.card:hover{transform:translateY(-3px);border-color:rgba(236,201,138,.5)}
     /* at the very start the name sits near the middle of the screen, then climbs to its place as you scroll */
     var wd = document.getElementById('words'); wd.style.translate = '0px 0px';
     var wr = wd.getBoundingClientRect(), sr = stage.getBoundingClientRect();
-    nameShift = calm ? 0 : Math.max(0, (vh * .33 - ((wr.top + wr.bottom) / 2 - sr.top)) / s);
+    nameShift = 0; /* the name holds still; nothing on screen travels down */
     draw(true);
   }
   var lastP = -1, lastGray = '', nameShift = 0, nameEl = document.getElementById('words');
@@ -512,7 +512,7 @@ a.card:hover{transform:translateY(-3px);border-color:rgba(236,201,138,.5)}
     var gk = calm ? 1 : clamp((p - .74) / .16); gk = 1 - Math.pow(1 - gk, 3);
     var run = stage.clientWidth * 1.1;
     g1.style.opacity = gk ? 1 : 0;
-    g1.style.transform = 'translateY(' + (-(1 - gk) * dropFrom) + 'px)';
+    g1.style.opacity = gk; g1.style.transform = 'translateY(' + ((1 - gk) * vh * .03) + 'px)';
     var sk = calm ? 1 : clamp((p - .84) / .1); say.style.opacity = sk; say.style.transform = 'translateY(' + (1 - sk) * vh * .03 + 'px)';
     var vk = calm ? 1 : clamp((p - .88) / .08); document.querySelector('.verbs').style.opacity = vk;
     var ld = document.querySelector('.lead'); ld.style.opacity = (calm || window.__intro) ? (calm ? 1 : 1 - clamp(p / .1)) : 0;
