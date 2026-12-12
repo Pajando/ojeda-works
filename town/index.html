@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ojeda Works Town: walk through Ojeda Works, AO Audit and My Own Hit in 3D</title>
-<meta name="description" content="A little 3D town square in Napa. Walk up to Ojeda Works (video, websites, content and ads for local businesses), AO Audit (free AI-visibility scan) and My Own Hit (custom songs) and step inside.">
+<title>Ojeda Works Town: walk through Ojeda Works and AO Audit in 3D</title>
+<meta name="description" content="A little 3D town square in Napa. Walk up to Ojeda Works (video, websites, content and ads for local businesses) and AO Audit (free AI-visibility scan) and step inside.">
 <link rel="canonical" href="https://ojedaworks.com/town/">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <meta property="og:title" content="Ojeda Works Town">
-<meta property="og:description" content="Walk through Ojeda Works, AO Audit and My Own Hit in a little 3D Napa town square.">
+<meta property="og:description" content="Walk through Ojeda Works and AO Audit in a little 3D Napa town square.">
 <meta property="og:url" content="https://ojedaworks.com/town/">
 <meta property="og:image" content="https://ojedaworks.com/assets/og-card.jpg">
 <meta property="og:type" content="website">
@@ -82,7 +82,6 @@ html.embed .chip p { display: none; }
     <nav class="dir" aria-label="Walk to a building">
       <button type="button" data-go="ow"><span class="dot" style="background:var(--violet)"></span>Ojeda Works</button>
       <button type="button" data-go="ao"><span class="dot" style="background:var(--blue)"></span>AO Audit</button>
-      <button type="button" data-go="mh"><span class="dot" style="background:var(--rosa)"></span>My Own Hit</button>
     </nav>
   </div>
   <details class="about" id="about">
@@ -91,7 +90,6 @@ html.embed .chip p { display: none; }
     <ul>
       <li><a href="/" target="_blank" rel="noopener">Ojeda Works</a>: video, web development, content and advertising that get local businesses found and called.</li>
       <li><a href="https://aoaudit.com" target="_blank" rel="noopener">AO Audit</a>: a free 60-second scan of how easily Google and AI tools like ChatGPT, Gemini and Perplexity can read your website. <a href="https://aoaudit.com/lab/" target="_blank" rel="noopener">Walk through the 3D lab</a>.</li>
-      <li><a href="/custom-songs.html" target="_blank" rel="noopener">My Own Hit</a>: your story made into a real song, in English, Spanish or both.</li>
     </ul>
     <p><a href="/" target="_blank" rel="noopener">Back to ojedaworks.com</a></p>
   </details>
@@ -118,9 +116,6 @@ html.embed .chip p { display: none; }
     ao: { name: 'AO Audit', kick: 'The check-up', url: 'https://aoaudit.com/lab/', host: 'aoaudit.com', cta: 'Step into the AO Audit Lab ↗', color: '#1f3fd1',
           desc: 'Free Answer Optimization audit: a live scan of your site that checks how easily Google and AI tools like ChatGPT, Gemini and Perplexity can read it.',
           facts: ['Your AO Score in 60 seconds', 'Free', 'Walk through what it checks in the 3D lab'] },
-    mh: { name: 'My Own Hit', kick: 'The song shop', url: '/custom-songs.html', host: 'ojedaworks.com', cta: 'Order a song ↗', color: '#e4007c',
-          desc: "Your story, made into a real song in the style you've always wanted: corridos, oldies, R&B, country. In English, Spanish, or both.",
-          facts: ['English, Spanish, or both', 'Made from your own story'] }
   };
 
   const canvas = document.getElementById('scene');
@@ -254,20 +249,10 @@ html.embed .chip p { display: none; }
   const lens = new THREE.Mesh(new THREE.TorusGeometry(1.3, 0.22, 12, 36), mat(0x1f3fd1)); lens.position.set(0, 8.4, 0); lens.castShadow = true; ao.add(lens);
   const glass = new THREE.Mesh(new THREE.CircleGeometry(1.15, 32), new THREE.MeshStandardMaterial({ color: 0xcfe2ff, transparent: true, opacity: 0.55, side: THREE.DoubleSide })); glass.position.set(0, 8.4, 0); ao.add(glass);
   const handle = cyl(0.18, 0.18, 1.8, 0x0f1420, 1.4, 7.0, 0, ao); handle.rotation.z = Math.PI / 4;
-  // 3. My Own Hit (east, facing west)
-  const mh = makeBuilding('mh', [20, -3], -Math.PI / 2, 9, 6, 7, 0x16133d, 0xe4007c);
-  windowRow(mh, 4.1, 3.51, [-3, 3], 0xffc46b);
-  sign([{ t: 'MY OWN HIT', size: 150, y: 0.5 }], '#e4007c', '#ffffff', 6.5, 1.3, mh, 0, 5.2, 3.52);
-  for (let i = 0; i < 7; i++) box(1.05, 0.12, 1.4, i % 2 ? 0xffffff : 0xf6a821, -3.15 + i * 1.05, 3.6, 4.1, mh).rotation.x = 0.35; // awning
-  const vinyl = new THREE.Group(); vinyl.position.set(0, 8.2, 0); mh.add(vinyl);
-  const rec = cyl(2.2, 2.2, 0.12, 0x111111, 0, 0, 0, vinyl, 48); rec.rotation.x = Math.PI / 2; rec.material.roughness = 0.35;
-  const lab = cyl(0.75, 0.75, 0.14, 0xe4007c, 0, 0, 0, vinyl, 32); lab.rotation.x = Math.PI / 2;
-  cyl(0.12, 0.12, 2.2, 0x0f1420, 0, 6.9, -0.2, mh);
-
   // Signpost in the plaza
   const post = cyl(0.12, 0.12, 3.4, 0x6b4f35, 5, 1.7, 7);
   solids.push({ x0: 4.5, x1: 5.5, z0: 6.5, z1: 7.5 });
-  const arrows = [['↑ OJEDA WORKS', '#5b21e0', 0], ['← AO AUDIT', '#1f3fd1', 0.85], ['MY OWN HIT →', '#e4007c', 1.7]];
+  const arrows = [['↑ OJEDA WORKS', '#5b21e0', 0], ['← AO AUDIT', '#1f3fd1', 0.85]];
   arrows.forEach(([t, c, k]) => sign([{ t, size: 120, y: 0.52 }], c, '#ffffff', 2.6, 0.55, scene, 5, 3.1 - k * 0.65 + 0.0, 7.13));
 
   // Trees, lamps, benches
@@ -426,7 +411,7 @@ html.embed .chip p { display: none; }
     const swing = moving ? Math.sin(walkT) * 0.5 : 0;
     legs[0].rotation.x = swing; legs[1].rotation.x = -swing;
     me.position.y = moving ? Math.abs(Math.sin(walkT)) * 0.12 : 0;
-    if (!reduce) { vinyl.rotation.z += dt * 1.2; lens.rotation.y += dt * 0.4; glass.rotation.y = lens.rotation.y; }
+    if (!reduce) { lens.rotation.y += dt * 0.4; glass.rotation.y = lens.rotation.y; }
     marker.material.opacity = 0.55 + Math.sin(performance.now() / 200) * 0.3;
     // nearest door
     let near = null;
