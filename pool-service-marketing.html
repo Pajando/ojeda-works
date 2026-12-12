@@ -7,10 +7,6 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="description" content="Losing pool accounts or driving too far between stops? Honest pool service marketing: proof you show up, a tighter route, and what to skip.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link href="https://fonts.cdnfonts.com/css/sifonn" rel="stylesheet">
 <link rel="stylesheet" href="assets/brand.css">
 <link rel="canonical" href="https://ojedaworks.com/pool-service-marketing.html">
 <meta name="robots" content="index, follow">
@@ -143,24 +139,23 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site">
+<header class="site" data-v="2">
   <div class="wrap">
-    <a class="mark" href="index.html">
-      <span class="word">Ojeda Works</span>
-    </a>
-    <nav class="links">
-      <a href="https://aoaudit.com" target="_blank" rel="noopener">Answer Optimization Audit</a>
-      <a href="video.html">Video</a>
-      <a href="web-development.html">Web</a>
-      <a href="content-social.html">Content</a>
-      <a href="advertising.html">Advertising</a>
-      <a href="about.html">About</a>
-      <a href="/town/">3D Town</a>
-      <a href="contact.html">Contact</a>
-      <a href="es.html">Español</a>
-    </nav>
+    <a class="mark" href="index.html"><span class="word">Ojeda Works</span></a>
+    <div class="hactions"><a class="hcall" href="contact.html">Free 15-min call</a><button class="hbtn" id="menubtn" aria-expanded="false" aria-controls="menu">Menu</button></div>
   </div>
 </header>
+<nav class="menu" id="menu" aria-label="Main menu">
+  <button class="close" id="menuclose">Close</button>
+  <a href="contact.html">Book a free call</a>
+  <a href="video.html">Video</a>
+  <a href="web-development.html">Websites</a>
+  <a href="content-social.html">Content &amp; social</a>
+  <a href="advertising.html">Advertising</a>
+  <a href="guides.html">Free tools &amp; guides</a>
+  <a href="about.html">About</a>
+  <a href="es.html" hreflang="es">Espa&ntilde;ol</a>
+</nav>
 
 <section id="main" class="hero">
   <div class="wrap">
@@ -227,12 +222,36 @@
   </div>
 </section>
 
-<footer class="site">
+<section class="callband" data-v="2">
   <div class="wrap">
-    <div>&copy; 2026 Ojeda Works. Napa, CA.</div>
-    <div><a href="mailto:alejandro@ojedaworks.com">alejandro@ojedaworks.com</a> &middot; <a href="https://aoaudit.com" target="_blank" rel="noopener">aoaudit.com</a> &middot; <a href="/town/">Walk our 3D town</a> &middot; <a href="guides.html">Guides</a></div>
+    <h2>Want help with this in your business?</h2>
+    <p>Book a free 15-minute call. You tell Alejandro what is not working, and he tells you, in plain words, the one thing costing you the most customers.</p>
+    <p><a class="btn primary big" href="contact.html">Book a free 15-minute call</a></p>
+    <p class="small">Prefer to write? Email <a href="mailto:alejandro@ojedaworks.com">alejandro@ojedaworks.com</a></p>
   </div>
+</section>
+
+<footer class="site" data-v="2">
+  <div class="wrap fgrid">
+    <div class="fabout"><a class="mark" href="index.html"><span class="word">Ojeda Works</span></a><p>Ojeda Works makes video, websites, content and advertising for local businesses in Napa and the Bay Area. One person does the work, in English or Spanish.</p><p><a href="mailto:alejandro@ojedaworks.com">alejandro@ojedaworks.com</a><br>Napa, CA</p></div>
+    <div><h3>Services</h3><a href="video.html">Video</a><a href="web-development.html">Website development</a><a href="content-social.html">Content &amp; social</a><a href="advertising.html">Advertising</a></div>
+    <div><h3>Free</h3><a href="marketing-budget-calculator.html">Marketing budget calculator</a><a href="website-cost-calculator.html">Website cost calculator</a><a href="google-review-qr-code-generator.html">Review QR poster generator</a><a href="https://aoaudit.com" rel="noopener">Free website check</a><a href="guides.html">All free guides</a></div>
+    <div><h3>Company</h3><a href="about.html">About Ojeda Works</a><a href="contact.html">Book a free call</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="es.html" hreflang="es">Espa&ntilde;ol</a></div>
+  </div>
+  <div class="wrap fcopy">&copy; 2026 Ojeda Works. Napa, CA.</div>
 </footer>
 
+<noscript><style>.menu{display:flex!important;position:static!important;padding:1rem 1.5rem!important;background:none!important;flex-direction:row!important;flex-wrap:wrap;justify-content:flex-start!important}.menu a{font-size:1rem!important}.hbtn,.menu .close{display:none!important}</style></noscript>
+<script id="sitejs">
+(function(){
+  var b=document.getElementById('menubtn'),m=document.getElementById('menu'),c=document.getElementById('menuclose');
+  if(!b||!m)return;
+  function set(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';(o?c:b).focus();}
+  b.addEventListener('click',function(){set(true)});
+  c.addEventListener('click',function(){set(false)});
+  m.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open'))set(false)});
+})();
+</script>
 </body>
 </html>

@@ -1,19 +1,43 @@
 # Ojeda Works
 
-> Ojeda Works is the parent brand over AO Audit, video production, website development, content and social, and advertising — run by one person, Alejandro Ojeda, in Napa, CA. The premise across every division: make a business the answer AI and Google give, not just one option in a list.
+> Ojeda Works is a one-person studio in Napa, CA that makes video, websites, content and advertising for local businesses in Napa and the Bay Area, in English and Spanish. Alejandro Ojeda does the work himself and answers every email. The premise: make a business the answer Google and AI assistants give, not one option in a list.
 
-## Core pages
+## Key facts
 
-- [Home](https://ojedaworks.com/): what Ojeda Works is and the four divisions
-- [Video](https://ojedaworks.com/video.html): explainers, short-form ads, and social video built around one true point
-- [Car videos for used car lots](https://ojedaworks.com/car-videos.html): a 30-second vertical video of one car, made from the listing photos a lot already has; free sample of one car (Spanish: https://ojedaworks.com/videos-de-carros.html)
-- [Used car dealer marketing](https://ojedaworks.com/used-car-dealer-marketing.html): what a small used car lot should fix first (listings, Google Business Profile, video) so cars stop sitting, with sourced buyer data (Spanish: https://ojedaworks.com/como-vender-mas-carros-en-mi-lote.html)
-- [Website Development](https://ojedaworks.com/web-development.html): fast static sites with schema markup AI models can read
-- [Content & Social](https://ojedaworks.com/content-social.html): copy and social content in English and Spanish, written to answer real customer questions
-- [Advertising](https://ojedaworks.com/advertising.html): campaigns built around one real offer with tracked results
-- [About](https://ojedaworks.com/about.html): why Ojeda Works exists and how it started with AO Audit
-- [Contact](https://ojedaworks.com/contact.html): how to reach Alejandro directly
-- [Español](https://ojedaworks.com/es.html): the Spanish-language landing page
+- Business: Ojeda Works (parent name over the Answer Optimization Audit at aoaudit.com)
+- Founder and only worker: Alejandro Ojeda
+- Location: Napa, CA. Serves local businesses in Napa and the Bay Area
+- Services: video production, website development, content and social, advertising
+- Languages: English and Spanish (Spanish content is written fresh, not machine-translated)
+- Contact: alejandro@ojedaworks.com. Free 15-minute call: https://ojedaworks.com/contact.html
+- Free check: https://aoaudit.com (shows what Google and AI can read on a business website)
+- Prices: not published; projects vary. Typical market ranges are in the guides below
+- What it will not do: fake reviews, invented stats, borrowed credentials, or a promise of a number one Google ranking (Google says local ranking cannot be bought)
+
+## Core pages (English)
+
+- [Home](https://ojedaworks.com/): what Ojeda Works does and how to start
+- [Video](https://ojedaworks.com/video.html): explainers, short ads and social video built around one true point; editing of existing footage
+- [Website development](https://ojedaworks.com/web-development.html): fast, clear sites with structured data Google and AI assistants can read
+- [Content & social](https://ojedaworks.com/content-social.html): posts, page copy and review coaching in English and Spanish
+- [Advertising](https://ojedaworks.com/advertising.html): campaigns built around one real offer and judged by leads, calls and sales
+- [About](https://ojedaworks.com/about.html): who runs Ojeda Works, how it started with the Answer Optimization Audit, what it will not do
+- [Contact](https://ojedaworks.com/contact.html): book a free 15-minute call or email Alejandro
+- [Free tools and guides](https://ojedaworks.com/guides.html): budget calculator, website cost calculator, review QR poster generator, and problem-by-problem guides
+- [Car videos for used car lots](https://ojedaworks.com/car-videos.html): a 30-second vertical video of one car from the dealer's own listing photos; the first car is free
+- [Used car dealer marketing](https://ojedaworks.com/used-car-dealer-marketing.html): what a small used car lot should fix first, with sourced buyer data
+
+## Páginas principales (español)
+
+- [Inicio](https://ojedaworks.com/es.html): qué hace Ojeda Works y cómo empezar
+- [Video](https://ojedaworks.com/servicios-video.html): video para negocios locales de Napa y el Bay Area
+- [Páginas web](https://ojedaworks.com/servicios-paginas-web.html): páginas rápidas y claras con datos estructurados
+- [Contenido y redes](https://ojedaworks.com/servicios-contenido-redes.html): publicaciones, textos y guía de reseñas en español e inglés
+- [Publicidad](https://ojedaworks.com/servicios-publicidad.html): campañas medidas por clientes potenciales, llamadas y ventas
+- [Sobre nosotros](https://ojedaworks.com/sobre-ojeda-works.html): quién hace el trabajo y cómo empezó
+- [Contacto](https://ojedaworks.com/contacto.html): agenda una llamada gratis de 15 minutos o escribe a Alejandro
+- [Guías y herramientas](https://ojedaworks.com/guias.html): guías por problema, en español
+- [Videos para lotes de carros](https://ojedaworks.com/videos-de-carros.html): video de un carro hecho con las fotos del propio lote; el primero es gratis
 
 ## Articles
 

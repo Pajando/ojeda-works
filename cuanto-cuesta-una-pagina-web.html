@@ -7,14 +7,10 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="description" content="De $0 a más de $50,000. Los rangos por nivel, cuánto suma la versión en español, lo que vimos en 257 negocios de Napa y Solano, y qué pedir por escrito antes de pagar.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link href="https://fonts.cdnfonts.com/css/sifonn" rel="stylesheet">
 <link rel="stylesheet" href="assets/brand.css">
 <style>
 .data-table{width:100%;border-collapse:collapse;margin:1.25rem 0;font-size:1rem}
-.data-table th,.data-table td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line,#ddd);vertical-align:top}
+.data-table th,.data-table td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line,var(--line));vertical-align:top}
 .table-scroll{overflow-x:auto}
 .data-table.wide{min-width:34rem}
 </style>
@@ -185,25 +181,23 @@
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
 
-<header class="site">
+<header class="site" data-v="2">
   <div class="wrap">
-    <a class="mark" href="index.html">
-      <span class="word">Ojeda Works</span>
-    </a>
-    <nav class="links">
-      <a href="https://aoaudit.com/es.html" target="_blank" rel="noopener">Answer Optimization Audit</a>
-      <a href="video.html" hreflang="en">Video <span class="small">(EN)</span></a>
-      <a href="web-development.html" hreflang="en">Web <span class="small">(EN)</span></a>
-      <a href="content-social.html" hreflang="en">Contenido <span class="small">(EN)</span></a>
-      <a href="advertising.html" hreflang="en">Publicidad <span class="small">(EN)</span></a>
-      <a href="about.html" hreflang="en">Nosotros <span class="small">(EN)</span></a>
-      <a href="/town/" hreflang="en">Pueblo 3D <span class="small">(EN)</span></a>
-      <a href="contacto.html">Contacto</a>
-      <a href="es.html">Inicio</a>
-      <a href="how-much-does-a-website-cost.html" hreflang="en">English</a>
-    </nav>
+    <a class="mark" href="es.html"><span class="word">Ojeda Works</span></a>
+    <div class="hactions"><a class="hcall" href="contacto.html">Llamada gratis de 15 min</a><button class="hbtn" id="menubtn" aria-expanded="false" aria-controls="menu">Men&uacute;</button></div>
   </div>
 </header>
+<nav class="menu" id="menu" aria-label="Men&uacute; principal">
+  <button class="close" id="menuclose">Cerrar</button>
+  <a href="contacto.html">Agendar llamada gratis</a>
+  <a href="servicios-video.html">Video</a>
+  <a href="servicios-paginas-web.html">P&aacute;ginas web</a>
+  <a href="servicios-contenido-redes.html">Contenido y redes</a>
+  <a href="servicios-publicidad.html">Publicidad</a>
+  <a href="guias.html">Herramientas y gu&iacute;as</a>
+  <a href="sobre-ojeda-works.html">Sobre nosotros</a>
+  <a href="how-much-does-a-website-cost.html" hreflang="en">English</a>
+</nav>
 
 <section id="main" class="hero">
   <div class="wrap">
@@ -354,12 +348,36 @@
   </div>
 </section>
 
-<footer class="site">
+<section class="callband" data-v="2">
   <div class="wrap">
-    <div>&copy; 2026 Ojeda Works. Napa, CA.</div>
-    <div><a href="mailto:alejandro@ojedaworks.com">alejandro@ojedaworks.com</a> &middot; <a href="https://aoaudit.com" target="_blank" rel="noopener">aoaudit.com</a> &middot; <a href="/town/">Recorre nuestro pueblo en 3D</a> &middot; <a href="privacidad.html">Privacidad</a> &middot; <a href="terminos.html">Términos</a> &middot; <a href="guias.html">Guías</a></div>
+    <h2>&iquest;Quieres ayuda con esto en tu negocio?</h2>
+    <p>Agenda una llamada gratis de 15 minutos. Le cuentas a Alejandro qu&eacute; no est&aacute; funcionando, y &eacute;l te dice, en palabras claras, lo que m&aacute;s te est&aacute; costando clientes.</p>
+    <p><a class="btn primary big" href="contacto.html">Agenda una llamada gratis de 15 minutos</a></p>
+    <p class="small">&iquest;Prefieres escribir? Manda un correo a <a href="mailto:alejandro@ojedaworks.com">alejandro@ojedaworks.com</a></p>
   </div>
+</section>
+
+<footer class="site" data-v="2">
+  <div class="wrap fgrid">
+    <div class="fabout"><a class="mark" href="es.html"><span class="word">Ojeda Works</span></a><p>Ojeda Works hace video, p&aacute;ginas web, contenido y publicidad para negocios locales de Napa y el Bay Area. Una sola persona hace el trabajo, en espa&ntilde;ol o en ingl&eacute;s.</p><p><a href="mailto:alejandro@ojedaworks.com">alejandro@ojedaworks.com</a><br>Napa, CA</p></div>
+    <div><h3>Servicios</h3><a href="servicios-video.html">Video</a><a href="servicios-paginas-web.html">P&aacute;ginas web</a><a href="servicios-contenido-redes.html">Contenido y redes</a><a href="servicios-publicidad.html">Publicidad</a></div>
+    <div><h3>Gratis</h3><a href="marketing-budget-calculator.html">Calculadora de presupuesto (ingl&eacute;s)</a><a href="website-cost-calculator.html">Calculadora de costo de p&aacute;gina web (ingl&eacute;s)</a><a href="codigo-qr-para-resenas-de-google.html">C&oacute;digo QR para rese&ntilde;as</a><a href="https://aoaudit.com/es.html" rel="noopener">Revisi&oacute;n gratis de tu p&aacute;gina</a><a href="guias.html">Todas las gu&iacute;as</a></div>
+    <div><h3>Empresa</h3><a href="sobre-ojeda-works.html">Sobre Ojeda Works</a><a href="contacto.html">Agendar llamada gratis</a><a href="contacto.html">Contacto</a><a href="privacidad.html">Privacidad</a><a href="terminos.html">T&eacute;rminos</a><a href="how-much-does-a-website-cost.html" hreflang="en">English</a></div>
+  </div>
+  <div class="wrap fcopy">&copy; 2026 Ojeda Works. Napa, CA.</div>
 </footer>
 
+<noscript><style>.menu{display:flex!important;position:static!important;padding:1rem 1.5rem!important;background:none!important;flex-direction:row!important;flex-wrap:wrap;justify-content:flex-start!important}.menu a{font-size:1rem!important}.hbtn,.menu .close{display:none!important}</style></noscript>
+<script id="sitejs">
+(function(){
+  var b=document.getElementById('menubtn'),m=document.getElementById('menu'),c=document.getElementById('menuclose');
+  if(!b||!m)return;
+  function set(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';(o?c:b).focus();}
+  b.addEventListener('click',function(){set(true)});
+  c.addEventListener('click',function(){set(false)});
+  m.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open'))set(false)});
+})();
+</script>
 </body>
 </html>
