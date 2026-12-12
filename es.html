@@ -2,822 +2,567 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ojeda Works: Más clientes para tu negocio local | Napa, CA</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0b">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<meta name="description" content="¿Tus clientes no te encuentran? Ojeda Works hace el video, el desarrollo web, el contenido y la publicidad que te traen clientes. Napa, CA. En español.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link href="https://fonts.cdnfonts.com/css/sifonn" rel="stylesheet">
-<link rel="stylesheet" href="assets/brand.css?v=20261018">
+<meta name="robots" content="index, follow">
+<title>Ojeda Works: Video, Páginas Web, Contenido y Publicidad para Negocios Locales | Napa, CA</title>
+<meta name="description" content="Ojeda Works hace el video, las páginas web, el contenido y la publicidad que ayudan a los negocios locales de Napa y el Bay Area a que los encuentren y les llamen. Una sola persona lo hace todo, en español o en inglés.">
 <style>
-/* homepage 3D hero — dark stage, rest of site stays light */
-.hero-3d{position:relative;overflow:hidden;background:
-  radial-gradient(1200px 600px at 78% 30%, rgba(91,33,224,.45), transparent 60%),
-  radial-gradient(900px 500px at 15% 85%, rgba(212,83,126,.18), transparent 60%),
-  linear-gradient(160deg,#0b0e1a 0%,#131033 55%,#0b0e1a 100%);
-  padding:5.5rem 0 4.5rem}
-.hero-3d .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:2rem;align-items:center}
-.hero-3d .eyebrow{color:#b9a5f5;letter-spacing:.14em}
-.hero-3d h1{font-family:'Sifonn','Bricolage Grotesque',sans-serif;font-weight:700;
-  font-size:clamp(2.5rem,6vw,4.2rem);line-height:1.04;margin:0 0 1rem;
-  color:#dcd2ff;text-wrap:balance}
-@supports ((-webkit-background-clip:text) or (background-clip:text)){
-  .hero-3d h1{background:linear-gradient(92deg,#ffffff 0%,#cfc2ff 55%,#8f7bff 100%);
-    -webkit-background-clip:text;background-clip:text;color:transparent}
-}
-section.hero-3d p.lede{color:#f2f0fb;font-size:1.22rem;font-weight:500;line-height:1.55;max-width:34rem;margin:0 0 1.5rem;text-shadow:0 1px 12px rgba(11,14,26,.8)}
-.hero-3d .btn.primary{background:linear-gradient(135deg,var(--cta),var(--cta-deep));color:#fff;
-  box-shadow:0 0 28px rgba(219,58,0,.45);border:none}
-.hero-3d .btn.primary:hover{box-shadow:0 0 40px rgba(219,58,0,.7);background:linear-gradient(135deg,var(--cta-deep),var(--cta-press))}
-.hero-3d .btn.ghost{border:1.5px solid #ff5a1f;color:#ffa07e;backdrop-filter:blur(4px)}
-.hero-3d .btn.ghost:hover{border-color:#ff8a5c;color:#ffc4ab;box-shadow:0 0 20px rgba(244,61,0,.35)}
-#hero-stage{position:relative;min-height:340px}
-#hero-canvas{width:100%;height:100%;position:absolute;inset:0;display:block}
-.hero-fallback{position:absolute;inset:0;background:radial-gradient(closest-side,rgba(124,77,255,.5),rgba(91,33,224,.15) 60%,transparent);filter:blur(6px);border-radius:50%}
-@media (max-width:760px){
-  .hero-3d .wrap{grid-template-columns:1fr}
-  #hero-stage{position:absolute;inset:0;min-height:0;opacity:.18;z-index:-1}
-  .hero-3d{padding:4rem 0 3.5rem}
-}
-@media (prefers-reduced-motion: reduce){ #hero-canvas{display:none} }
-section.hero-3d p.small{color:#c9c4dd;max-width:34rem;margin:.75rem 0 0}
-section.hero-3d p.hero-honest{margin-top:.5rem}
-.songs-line{margin:0;color:var(--dim)}
-/* "Enter your website" scan box under the town (2026-10-30): hands off to the AO Audit scanner in a new tab */
-.scanbox{position:relative;z-index:10;background:var(--panel,#fbfcfe);border-bottom:1px solid var(--line,#e4e7ef);padding:2.2rem 0 2.4rem!important;margin:0}
-.scanbox h2{margin:0 0 .4rem;font-size:clamp(1.45rem,3.4vw,2.1rem);line-height:1.15;text-wrap:balance}
-.scanbox p{margin:0 0 1rem;color:var(--dim,#5b6373);max-width:44rem}
-.scanbox form{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end;max-width:52rem}
-.scanbox label{display:flex;flex-direction:column;gap:.25rem;font-size:.9rem;font-weight:600;color:var(--ink,#0f1420);flex:1 1 15rem;min-width:0}
-.scanbox input{font:inherit;font-weight:400;font-size:1.05rem;padding:.7rem .8rem;border:1.5px solid var(--line,#e4e7ef);border-radius:.5rem;background:#fff;color:var(--ink,#0f1420);min-width:0}
-.scanbox input:focus-visible{outline:3px solid #5b21e0;outline-offset:1px}
-.scanbox button{flex:0 0 auto;border:0;cursor:pointer;font:inherit;font-weight:700;font-size:1.02rem;padding:.8rem 1.4rem;border-radius:.5rem;color:#fff;background:linear-gradient(135deg,var(--cta,#db3a00),var(--cta-deep,#c53000))}
-.scanbox button:hover{background:linear-gradient(135deg,var(--cta-deep,#c53000),var(--cta-press,#ad2a00))}
-.scanbox .small{margin:.8rem 0 0;font-size:.88rem}
-html.walk section.scanbox{background:#0f1420!important;border-bottom:1px solid rgba(242,238,228,.12)}
-html.walk section.scanbox>.wrap{background:transparent!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;max-width:var(--max)!important;margin:0 auto!important;padding:0 1.25rem!important}
-html.walk section.scanbox h2{color:#fff;font-size:clamp(1.45rem,3.4vw,2.1rem);line-height:1.15}
-html.walk section.scanbox p{color:rgba(242,238,228,.82)}
-html.walk section.scanbox label{color:#fff}
-/* Ojeda Works Town is the first screen (Alejandro, 2026-10-24) */
-.town-hero{position:relative;z-index:10;background:#cfd9e6;padding:0!important;margin:0}
-.town-hero iframe{display:block;width:100%;height:calc(100svh - 4rem - 52px);min-height:420px;max-height:880px;border:0}
-.town-bar{display:flex;background:#0f1420}
-.town-bar .town-more{flex:1 1 50%;padding:0 .6rem;text-align:center;font-size:.95rem}
-.town-bar .town-more+.town-more{border-left:1px solid rgba(255,255,255,.18)}
-.town-more{display:flex;align-items:center;justify-content:center;height:52px;background:#0f1420;color:#fff;font-weight:600;text-decoration:none;letter-spacing:.01em}
-.town-more:hover,.town-more:focus-visible{background:#5b21e0;color:#fff}
-@media (max-width:760px){.town-hero iframe{height:calc(100svh - 52px - 7.6rem);min-height:360px}}
-</style>
-<script>
-/* walk-through gate: decide BEFORE first paint so the layout never shifts.
-   No JS, reduced motion, save-data, no WebGL or a very weak device = the plain page. */
-(function(){try{var d=document.documentElement,n=navigator,c=n.connection;
-if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-if(c&&c.saveData)return;
-if(!('WebGLRenderingContext' in window))return;
-if((n.hardwareConcurrency||4)<3)return;
-if(n.deviceMemory&&n.deviceMemory<2)return;
-if(/[?&]walk=0\b/.test(location.search))return;
-d.classList.add('walk');}catch(e){}})();
-</script>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
-<style>
-/* ===== 3D walk-through layer (only when html.walk is set by the gate above) =====
-   Style borrowed (not copied) from the apple.com taste notes, in Ojeda Works tokens:
-   two surfaces only (ink panels + cream footer), the 3D scene carries the color,
-   one accent (CTA orange-red) for everything clickable, pill buttons, small chrome,
-   12px gaps, no shadows, cubic-bezier(.4,0,.6,1) at .24-.32s. */
-#walk-canvas,.walk-sky{display:none}
-html.walk{--w-ink:rgba(15,20,32,.88);--w-ink-solid:#0f1420;--w-cream:#f2eee4;
-  --w-acc:#db3a00;--w-acc-on-dark:#ff7a45;--w-acc-on-light:#b83000;--w-ease:cubic-bezier(.4,0,.6,1);
-  --w-text:#f2eee4;--w-text-2:rgba(242,238,228,.78);--w-text-3:rgba(242,238,228,.62);
-  background:#0a0d18;color-scheme:dark}
-html.walk body{background:transparent;color:var(--w-text)}
-html.walk .walk-sky{display:block;position:fixed;inset:0;z-index:-2;pointer-events:none;
-  background:linear-gradient(180deg,#070a14 0%,#0d1124 48%,#151633 62%,#0c0e18 63%,#0a0d16 100%)}
-html.walk #walk-canvas{display:block;position:fixed;inset:0;width:100%;height:100%;z-index:-1;
-  opacity:0;transition:opacity .9s var(--w-ease);pointer-events:none}
-html.walk-live #walk-canvas{opacity:1}
+*{box-sizing:border-box}
+body{margin:0;background:#0b0b0b;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif}
+.scene{height:500vh;position:relative}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#232323}
+.frame{position:absolute}
+.frame video,.frame .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.finale{position:absolute;inset:0;opacity:0}
+.finale img{position:absolute;inset:0;width:100%;height:100%;will-change:transform}
+.finale .west{-webkit-mask-image:linear-gradient(90deg,#000 52%,transparent 60%);mask-image:linear-gradient(90deg,#000 52%,transparent 60%);transform-origin:0 38%}
+.finale .east{-webkit-mask-image:linear-gradient(90deg,transparent 40%,#000 48%);mask-image:linear-gradient(90deg,transparent 40%,#000 48%);transform-origin:100% 38%}
+.portrait .frame{-webkit-mask-image:linear-gradient(transparent,#000 14%);mask-image:linear-gradient(transparent,#000 14%)}
+.lights{position:absolute;z-index:1;left:0;right:0;top:0;height:44%;background:url(assets/hero/aurora.jpg) center bottom/100% 100% no-repeat;mix-blend-mode:screen;pointer-events:none;-webkit-mask-image:linear-gradient(#000 72%,transparent 96%);mask-image:linear-gradient(#000 72%,transparent 96%);animation:drift 14s ease-in-out infinite alternate}
+.portrait .lights{left:-70%;right:-70%;height:52%}
+.shade{position:absolute;z-index:2;left:0;right:0;top:0;height:48%;background:linear-gradient(rgba(0,0,0,.62),rgba(0,0,0,.42) 55%,transparent);pointer-events:none}
+.lights.b{height:52%;background-image:url(assets/hero/aurora.jpg);transform-origin:50% 100%;opacity:1;filter:hue-rotate(150deg) saturate(3) brightness(2.3);animation:driftb 21s ease-in-out infinite alternate,hueb 34s ease-in-out infinite alternate}
+.lights.c{height:48%;transform-origin:50% 100%;opacity:.9;filter:hue-rotate(-55deg) saturate(3) brightness(2.1);animation:driftc 29s ease-in-out infinite alternate}
+.portrait .lights.b,.portrait .lights.c{height:58%}
+#words span{background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,1) 50%,transparent 62%) -150% 0/250% 100% no-repeat,linear-gradient(180deg,#ffffff 0%,#ffffff 55%,#e2e6ec 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#e3e7ec;animation:shine 5.5s ease-in-out 1.6s infinite}
+#words span+span{animation-delay:1.85s}
+#words span{text-shadow:none;filter:drop-shadow(0 .03em .2em rgba(0,0,0,.7))}
+body.scrolling .lights,body.scrolling #words span,body.scrolling .gold span{animation-play-state:paused}
+@keyframes shine{0%{background-position:-150% 0,0 0}45%,100%{background-position:150% 0,0 0}}
+@keyframes driftb{from{transform:scaleX(-1) translateX(3%) scaleY(1.04)}to{transform:scaleX(-1) translateX(-3.5%) scaleY(.92)}}
+@keyframes hueb{from{filter:hue-rotate(130deg) saturate(3) brightness(2.2)}to{filter:hue-rotate(195deg) saturate(3.4) brightness(2.5)}}
+@keyframes driftc{0%{transform:translateX(-4%) scaleY(.9);opacity:.45}50%{opacity:1}100%{transform:translateX(4.5%) scaleY(1.08);opacity:.6}}
+@keyframes drift{from{transform:translateX(-1.5%) scaleY(.96);opacity:.7}to{transform:translateX(1.5%) scaleY(1.04);opacity:1}}
+#words,.second{position:absolute;z-index:2;left:0;right:0;margin:0;font-weight:600;text-transform:uppercase;text-align:center;color:#fff;text-shadow:0 .03em .3em rgba(0,0,0,.75)}
+#words{top:5%;font-weight:800;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.08;letter-spacing:.03em;padding-left:.03em;font-size:min(11vw,16vh);animation:arrive 1.6s ease both}
+.portrait #words{top:7%;font-size:min(21vw,11.5vh)}
+.portrait #words span{display:block}
+/* one column, one even gap between every piece, so nothing can crowd or overlap */
+.copy{position:absolute;z-index:3;left:0;right:0;top:5%;display:flex;flex-direction:column;align-items:center;gap:min(4.2vh,4.2vw)}
+.copy{transform-origin:50% 0}
+.copy #words,.copy .gold,.low .say{position:relative;top:auto;left:auto;right:auto;margin:0;width:100%;box-sizing:border-box}
+.copy #words{z-index:2}.copy .gold{z-index:1}
+.low{position:absolute;z-index:3;left:0;right:0;top:50%;display:flex;flex-direction:column;align-items:center;gap:min(3.2vh,2.2vw)}
+.verbs{display:flex;justify-content:center;gap:.7em;margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:min(2.7vw,4.2vh);color:#fff;text-shadow:0 .03em .3em rgba(0,0,0,.75);opacity:0;pointer-events:none}
+.verbs i{font-style:normal;color:#f0b52c}
+.portrait .verbs{gap:.5em;letter-spacing:.08em;font-size:min(4.7vw,2.8vh)}
+.low .verbs{position:static;width:100%}
+.portrait .copy{top:7%;gap:min(3.2vh,5vw)}
+.portrait .low{gap:min(3.2vh,5vw)}
+.second{top:41%;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:700;line-height:1.2;letter-spacing:.1em;font-size:min(3.1vw,4.7vh);opacity:0}
+.portrait .second{top:41%;font-size:min(5.2vw,3vh);padding:0 6vw;box-sizing:border-box}
+.portrait .second span{white-space:normal}
+.second span{display:block;white-space:nowrap}
+.gold{position:absolute;z-index:3;left:0;right:0;top:27%;display:flex;justify-content:center;gap:.6em;margin:0;text-align:center;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:min(4.1vw,6.2vh);line-height:1.1;pointer-events:none}
+.gold span{display:block;white-space:nowrap;color:#ecc98a;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.95) 50%,transparent 62%) -150% 0/250% 100% no-repeat,linear-gradient(180deg,#fff3c9 0%,#f6d98f 35%,#e2b865 65%,#c99a46 100%);animation:shine 5.5s ease-in-out 1.2s infinite;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 .03em .12em rgba(0,0,0,.7)) drop-shadow(0 0 .4em rgba(240,200,130,.5));opacity:0}
+.say{position:absolute;z-index:3;left:0;right:0;top:40%;margin:0;padding:0 5vw;box-sizing:border-box;text-align:center;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:min(5.6vw,8.6vh);line-height:1.1;color:#fff;text-shadow:0 .03em .3em rgba(0,0,0,.75);opacity:0;pointer-events:none}
+.portrait .say{top:40%;font-size:min(11vw,6vh)}
+.portrait .gold{top:30%;gap:.5em;letter-spacing:.04em;font-size:min(6.6vw,4vh)}
+.second span:nth-child(3){font-weight:800;font-size:1.3em;line-height:1.2;margin-top:.3em}
+.second span.where{font-weight:600;font-size:.62em;letter-spacing:.12em;margin-top:.9em;color:#f3d28a}
+.portrait .second span.where{font-size:.7em;letter-spacing:.06em}
+.cta{position:absolute;z-index:7;left:50%;bottom:calc(8% + env(safe-area-inset-bottom));transform:translateX(-50%);width:max-content;background:#c53000;color:#fff;padding:1rem 1.5rem;border-radius:.6rem;font-weight:600;text-decoration:none;opacity:0;visibility:hidden}
+@keyframes arrive{from{opacity:0;transform:translateY(-.35em)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#words,.lights,.gold span{animation:none}}
 
-/* small chrome: the content is the loudest thing */
-html.walk header.site{background:var(--w-ink);border-bottom:1px solid rgba(242,238,228,.08)}
-html.walk header.site .wrap{padding:.6rem 1.5rem;gap:1rem}
-html.walk .mark{color:var(--w-text)}
-html.walk .mark .word{font-size:1rem}
-html.walk nav.links{gap:.25rem 1.25rem}
-html.walk nav.links a{color:var(--w-text-2);font-size:.8rem;transition:color .32s var(--w-ease)}
-html.walk nav.links a:hover{color:var(--w-acc-on-dark)}
-html.walk footer.site{background:var(--w-cream);border-top:0;color:rgba(15,20,32,.66);font-size:.75rem}
-html.walk footer.site a{color:var(--w-acc-on-light);transition:color .32s var(--w-ease)}
-html.walk footer.site a:hover{color:#8f2500}
-
-/* sections become transparent; words sit on ink panels on the left */
-html.walk section,html.walk section.tint,html.walk section.founder,html.walk .hero-3d{background:transparent}
-html.walk section[data-station]{padding:22vh 0}
-html.walk .hero-3d[data-station]{padding:0;min-height:calc(100svh - 4rem);display:flex;align-items:center}
-html.walk .hero-3d .wrap{display:block;width:100%}
-html.walk #hero-stage{display:none}
-html.walk section.car-promo{padding:16vh 0}
-html.walk .hero-3d .wrap>div:first-child,
-html.walk section.car-promo .card,
-html.walk .walk-svc>.card,
-html.walk section:not(.hero-3d):not(.car-promo):not(.walk-svc-sec)>.wrap{
-  background:var(--w-ink);border:0;border-radius:18px;box-shadow:none;
-  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-html.walk .hero-3d .wrap>div:first-child{padding:2.25rem;max-width:38rem}
-html.walk section:not(.hero-3d):not(.car-promo):not(.walk-svc-sec)>.wrap{padding:2.25rem;max-width:40rem;margin-left:max(1rem,calc(50% - 32rem));margin-right:auto}
-html.walk .hero-3d .wrap,html.walk .walk-svc-sec>.wrap,html.walk section.car-promo>.wrap{max-width:var(--max)}
-html.walk section.car-promo .card{max-width:40rem;column-gap:1.5rem}
-html.walk .walk-svc-sec>.wrap>h2,html.walk .walk-svc-sec>.wrap>p.lede{background:var(--w-ink);max-width:36rem;margin:0;
-  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-html.walk .walk-svc-sec>.wrap>h2{padding:2rem 2.25rem .5rem;border-radius:18px 18px 0 0}
-html.walk .walk-svc-sec>.wrap>p.lede{padding:0 2.25rem 2rem;border-radius:0 0 18px 18px}
-html.walk .grid{grid-template-columns:1fr;gap:12px;margin:1.5rem 0 0}
-html.walk .grid.walk-svc{grid-template-columns:minmax(0,34rem);gap:62vh;margin:62vh 0 62vh}
-html.walk .walk-svc-sec .songs-line{background:var(--w-ink);max-width:34rem;padding:1.5rem 2rem;border-radius:18px;margin:0 0 30vh;color:var(--w-text-2);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-html.walk section.hero-3d p.small{color:var(--w-text-3);font-size:.9rem}
-html.walk section.hero-3d p.hero-honest{color:var(--w-text-2);border-top:1px solid rgba(242,238,228,.12);padding-top:.75rem;margin-top:1rem}
-/* cards inside a panel: same ink surface, separated by a hairline, no third tint */
-html.walk section .wrap .card{background:transparent;border:0;border-top:1px solid rgba(242,238,228,.12);border-radius:0;padding:1.1rem 0 0}
-html.walk section .wrap .walk-svc>.card,html.walk section.car-promo .wrap .card{background:var(--w-ink);border:0;border-radius:18px;padding:1.75rem 2rem}
-html.walk a.card{transition:background-color .24s var(--w-ease)}
-html.walk a.card:hover{border-color:transparent}
-html.walk section .wrap .walk-svc>a.card:hover{background:rgba(15,20,32,.97)}
-html.walk a.card:hover h3{color:var(--w-acc-on-dark)}
-html.walk .founder-grid{grid-template-columns:1fr}
-html.walk .founder-photo img{margin:1rem 0 0;max-width:12rem;box-shadow:none;border-radius:12px}
-html.walk .car-promo .thumb{border-radius:12px}
-
-/* type: station title big and 600, one supporting line, then actions.
-   Brand fonts kept (Sifonn / Bricolage Grotesque / IBM Plex Sans), not Apple's. */
-html.walk h1,html.walk h2,html.walk h3{color:var(--w-text)}
-html.walk .hero-3d h1{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--w-text);
-  font-size:clamp(2.5rem,5.2vw,3.5rem);line-height:1.07}
-html.walk section h2{font-weight:600;font-size:clamp(1.9rem,4vw,3.5rem);line-height:1.07;letter-spacing:-.01em}
-html.walk .car-promo h2{font-size:clamp(1.5rem,2.6vw,2.25rem)}
-html.walk .walk-svc .card h3{font-size:clamp(1.5rem,2.4vw,1.75rem);font-weight:600;margin-bottom:.4rem}
-html.walk section p.lede,html.walk .founder p.lede,html.walk section.hero-3d p.lede{color:var(--w-text-2);font-size:clamp(1.1rem,1.6vw,1.3rem);font-weight:400;line-height:1.45;text-shadow:none}
-html.walk .card p{color:var(--w-text-2)}
-html.walk .car-promo .card p{color:var(--w-text-2)}
-html.walk .eyebrow,html.walk .card .tag,html.walk .hero-3d .eyebrow{color:var(--w-text-3);letter-spacing:.08em}
-html.walk .small{color:var(--w-text-3)}
-
-/* one accent for every clickable thing: fill = primary, outline = secondary, text = links */
-html.walk .btn{border-radius:980px;padding:.7rem 1.4rem;font-weight:500;transition:background-color .32s var(--w-ease),color .32s var(--w-ease),border-color .32s var(--w-ease),transform .24s var(--w-ease)}
-html.walk .btn.primary,html.walk .hero-3d .btn.primary{background:var(--w-acc);color:#fff;border:1.5px solid var(--w-acc);box-shadow:none}
-html.walk .btn.primary:hover,html.walk .hero-3d .btn.primary:hover{background:var(--cta-deep);border-color:var(--cta-deep);box-shadow:none;color:#fff}
-html.walk .btn.ghost,html.walk .hero-3d .btn.ghost{background:transparent;border:1.5px solid var(--w-acc-on-dark);color:var(--w-acc-on-dark);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
-html.walk .btn.ghost:hover,html.walk .hero-3d .btn.ghost:hover{background:rgba(255,122,69,.1);border-color:var(--w-acc-on-dark);color:var(--w-acc-on-dark);box-shadow:none}
-html.walk section p:has(> .btn){display:flex;flex-wrap:wrap;gap:12px}
-html.walk section a:not(.btn):not(.card){color:var(--w-acc-on-dark);transition:color .32s var(--w-ease)}
-html.walk section a:not(.btn):not(.card):hover{color:#ffa07e}
-html.walk .skip{transition:top .24s var(--w-ease)}
-
-@media (max-width:760px){
-  html.walk header.site .wrap{flex-direction:row;flex-wrap:wrap;align-items:center;padding:.6rem 1rem;gap:.35rem 1rem}
-  html.walk nav.links{gap:0 .9rem}
-  html.walk nav.links a{font-size:.78rem;padding:.4rem 0}
-  /* phones: the 3D object sits in the top part of the screen; text starts below it */
-  html.walk section[data-station]{padding:30svh 0 8svh}
-  html.walk .hero-3d[data-station]{padding:33svh 0 2rem;min-height:0;display:block}
-  html.walk section.walk-svc-sec{padding-top:55svh}
-  html.walk section[data-station="open"]{padding-top:42svh}
-  html.walk .hero-3d .wrap>div:first-child,
-  html.walk section:not(.hero-3d):not(.car-promo):not(.walk-svc-sec)>.wrap{padding:1.5rem 1.25rem;margin:0 .75rem;max-width:none}
-  html.walk .hero-3d .wrap,html.walk .walk-svc-sec>.wrap,html.walk section.car-promo>.wrap{padding:0 .75rem}
-  html.walk .walk-svc-sec>.wrap>h2{padding:1.5rem 1.25rem .4rem}
-  html.walk .walk-svc-sec>.wrap>p.lede{padding:0 1.25rem 1.5rem}
-  html.walk section .wrap .walk-svc>.card,html.walk section.car-promo .wrap .card{padding:1.5rem 1.25rem}
-  html.walk .grid.walk-svc{gap:52svh;margin:52svh 0 52svh;grid-template-columns:minmax(0,1fr)}
-  html.walk .walk-svc-sec .songs-line{padding:1.25rem;margin-bottom:20svh;background:rgba(15,20,32,.93);-webkit-backdrop-filter:none;backdrop-filter:none}
-  /* blur is costly on phones: a more opaque ink panel instead */
-  html.walk .hero-3d .wrap>div:first-child,html.walk section.car-promo .wrap .card,
-  html.walk section .wrap .walk-svc>.card,html.walk .walk-svc-sec>.wrap>h2,html.walk .walk-svc-sec>.wrap>p.lede,
-  html.walk section:not(.hero-3d):not(.car-promo):not(.walk-svc-sec)>.wrap{
-    -webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(15,20,32,.93)}
-}
-</style>
-<style>
-/* laptop intro (walk mode only): an empty scroll runway before the hero, a short HTML guide,
-   and an invisible "Step inside" button over the laptop. Without JS / with reduced motion
-   none of this exists and the hero is first, exactly as on the live page. */
-.laptop-intro,.lp-guide,.lp-enter{display:none}
-html.walk .laptop-intro{display:block;position:relative}
-html.walk .laptop-intro>.lp-run1{height:50vh}
-html.walk .laptop-intro>.lp-run2{height:100vh}
-html.walk .lp-guide{display:block;position:fixed;left:0;right:0;bottom:1.75rem;z-index:5;text-align:center;pointer-events:none;
-  transition:opacity .24s cubic-bezier(.4,0,.6,1);padding:0 1rem}
-html.walk .lp-guide .lp-big{margin:0;font-family:"Bricolage Grotesque","IBM Plex Sans",sans-serif;font-weight:700;
-  font-size:clamp(1.6rem,3.4vw,2.6rem);line-height:1.1;color:#fff;text-shadow:0 2px 18px rgba(10,13,24,.9)}
-html.walk .lp-guide .lp-small{margin:.6rem 0 0;font-size:1.05rem;color:rgba(242,238,228,.85);text-shadow:0 1px 10px rgba(10,13,24,.9)}
-html.walk .lp-guide .lp-arrow{display:inline-block;animation:lp-bounce 1.6s cubic-bezier(.4,0,.6,1) infinite}
-@keyframes lp-bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
-html.walk .lp-enter{display:block;position:fixed;left:12%;right:12%;top:14%;bottom:26%;z-index:4;background:transparent;border:0;
-  border-radius:18px;cursor:pointer;padding:0}
-html.walk .lp-enter:focus-visible{outline:2px solid #ffa07e;outline-offset:4px}
-@media (max-width:760px){
-  html.walk .laptop-intro>.lp-run1{height:33svh}
-  html.walk .laptop-intro>.lp-run2{height:67svh}
-  html.walk .lp-enter{left:2%;right:2%;top:24%;bottom:34%}
-  html.walk .lp-guide{bottom:2.5rem}
-}
-@media (prefers-reduced-motion: reduce){ html.walk .lp-guide .lp-arrow{animation:none} }
-/* the scene holds the hero panel only while the giant screen is still on view (var is 1 otherwise) */
-html.walk .hero-3d .wrap>div:first-child{opacity:var(--lp-hero,1)}
+/* ---------- homepage sections (private test) ---------- */
+html{scroll-behavior:smooth}
+.sr{font-style:normal;position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.menubtn{position:fixed;z-index:30;top:max(14px,env(safe-area-inset-top));right:14px;border:1px solid rgba(255,255,255,.35);background:rgba(10,10,10,.45);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font:700 .78rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:.8rem 1rem;border-radius:999px;cursor:pointer}
+.menubtn:hover{background:rgba(10,10,10,.7)}
+.menu{position:fixed;inset:0;z-index:40;background:rgba(8,8,9,.96);display:none;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;padding:2rem}
+.menu.open{display:flex}
+.menu a{color:#fff;text-decoration:none;font:800 clamp(1.5rem,5vw,2.4rem)/1.25 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:.25rem .5rem}
+.menu a:hover{color:#ecc98a}
+.menu .close{position:absolute;top:max(14px,env(safe-area-inset-top));right:14px;border:1px solid rgba(255,255,255,.35);background:none;color:#fff;font:700 .78rem/1 -apple-system,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:.8rem 1rem;border-radius:999px;cursor:pointer}
+.site{--gold:#ecc98a;--ink:#f3f1ec;--dim:#b6b2a8;--panel:#141416;--line:rgba(255,255,255,.1);background:#0b0b0b;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.6}
+.site section{padding:clamp(3.5rem,9vw,6.5rem) 0}
+.site .wrap{width:min(1080px,100% - 2.5rem);margin:0 auto}
+.site .eyebrow{display:block;color:var(--gold);font-weight:700;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;margin:0 0 1rem}
+.site h2{font-weight:800;font-size:clamp(1.8rem,5.2vw,3.2rem);line-height:1.08;letter-spacing:.005em;margin:0 0 1rem;text-wrap:balance}
+.site h3{font-size:1.2rem;font-weight:700;margin:0 0 .5rem;line-height:1.25}
+.site p{margin:0 0 1rem}
+.site .lede{font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--dim);max-width:40rem}
+.site a{color:var(--gold)}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));margin-top:2rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:1rem;padding:1.5rem;color:var(--ink);text-decoration:none;display:block;transition:transform .25s ease,border-color .25s ease}
+a.card:hover{transform:translateY(-3px);border-color:rgba(236,201,138,.5)}
+.card p{color:var(--dim);margin:0}
+.card .tag{display:inline-block;color:var(--gold);font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.8rem}
+.card .more{display:inline-block;margin-top:1rem;color:var(--gold);font-weight:700;font-size:.95rem}
+.btn{display:inline-block;background:#c53000;color:#fff!important;font-weight:700;text-decoration:none;padding:1rem 1.5rem;border-radius:.6rem;margin:.3rem .5rem .3rem 0}
+.btn:hover{background:#d93b06}
+.btn.ghost{background:none;border:1.5px solid rgba(255,255,255,.4)}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+.tint{background:#101012}
+.steps .card .num{font-size:2.4rem;font-weight:800;color:var(--gold);line-height:1;display:block;margin-bottom:.8rem}
+.founder-grid{display:grid;gap:2.5rem;grid-template-columns:1.2fr .8fr;align-items:center}
+.founder-photo{margin:0}
+.founder-photo img{width:100%;height:auto;border-radius:1rem;filter:grayscale(1) contrast(1.05);display:block}
+@media(max-width:760px){.founder-grid{grid-template-columns:1fr}.founder-photo{max-width:20rem}}
+.qa{background:var(--panel);border:1px solid var(--line);border-radius:.9rem;padding:1.3rem 1.4rem;margin:0 0 .8rem}
+.qa h3{font-size:1.15rem;margin:0 0 .5rem}
+.qa .ans{color:var(--dim)}
+.qa .ans p:last-child{margin-bottom:0}
+.qa .src{font-size:.88rem}
+.final{text-align:center;background:radial-gradient(900px 400px at 50% 0,rgba(197,48,0,.18),transparent 70%),#0b0b0b}
+.final .lede{margin:0 auto 1.5rem}
+.site footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--dim);font-size:.92rem}
+.site footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between}
+.site footer a{color:var(--dim)}
+.answer{font-size:clamp(1.1rem,2.4vw,1.35rem);color:var(--ink);max-width:44rem;line-height:1.55}
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.8rem 2rem;margin:1.5rem 0 0}
+.glance div{border-top:1px solid var(--line);padding-top:.7rem}
+.glance dt{color:var(--gold);font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.2rem}
+.glance dd{margin:0;color:var(--ink)}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style>
 <link rel="canonical" href="https://ojedaworks.com/es.html">
 <link rel="alternate" hreflang="en" href="https://ojedaworks.com/">
 <link rel="alternate" hreflang="es" href="https://ojedaworks.com/es.html">
 <link rel="alternate" hreflang="x-default" href="https://ojedaworks.com/">
-<meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ojeda Works">
-<meta property="og:title" content="Ojeda Works: Más clientes para tu negocio local | Napa, CA">
-<meta property="og:description" content="¿Tus clientes no te encuentran? Ojeda Works hace el video, el desarrollo web, el contenido y la publicidad que te traen clientes. Napa, CA. En español.">
-<meta property="og:url" content="https://ojedaworks.com/es.html">
+<meta property="og:title" content="Ojeda Works: Video, Páginas Web, Contenido y Publicidad para Negocios Locales | Napa, CA">
+<meta property="og:description" content="Ojeda Works hace el video, las páginas web, el contenido y la publicidad que ayudan a los negocios locales de Napa y el Bay Area a que los encuentren y les llamen. Una sola persona lo hace todo, en español o en inglés.">
+<meta property="og:url" content="https://ojedaworks.com/es.html"><meta property="og:locale" content="es_US">
 <meta property="og:image" content="https://ojedaworks.com/assets/og-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ojeda Works: Video, Páginas Web, Contenido y Publicidad para Negocios Locales | Napa, CA">
+<meta name="twitter:description" content="Ojeda Works hace el video, las páginas web, el contenido y la publicidad que ayudan a los negocios locales de Napa y el Bay Area a que los encuentren y les llamen. Una sola persona lo hace todo, en español o en inglés.">
 <meta name="twitter:image" content="https://ojedaworks.com/assets/og-card.jpg">
-<meta name="twitter:title" content="Ojeda Works: Más clientes para tu negocio local | Napa, CA">
-<meta name="twitter:description" content="¿Tus clientes no te encuentran? Ojeda Works hace el video, el desarrollo web, el contenido y la publicidad que te traen clientes. Napa, CA. En español.">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://ojedaworks.com/#org",
+   "name": "Ojeda Works",
+   "url": "https://ojedaworks.com/",
+   "logo": "https://ojedaworks.com/assets/logo-512.png",
+   "description": "Ojeda Works hace el video, las páginas web, el contenido y la publicidad que ayudan a los negocios locales de Napa y el Bay Area a que los encuentren y les llamen. Una sola persona lo hace todo, en español o en inglés.",
+   "founder": {
+    "@type": "Person",
+    "name": "Alejandro Ojeda",
+    "image": "https://ojedaworks.com/assets/alejandro.jpg"
+   },
+   "email": "alejandro@ojedaworks.com",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Napa",
+    "addressRegion": "CA",
+    "addressCountry": "US"
+   },
+   "sameAs": [
+    "https://www.instagram.com/ojedaworks",
+    "https://aoaudit.com/"
+   ],
+   "areaServed": [
     {
-      "@type": "Organization",
-      "@id": "https://ojedaworks.com/#org",
-      "name": "Ojeda Works",
-      "url": "https://ojedaworks.com/",
-      "logo": "https://ojedaworks.com/assets/logo-512.png",
-      "description": "Ojeda Works makes the video, websites, content and ads that help local businesses get found and called, plus the Answer Optimization Audit and custom songs. Napa, CA.",
-      "founder": {
-        "@type": "Person",
-        "name": "Alejandro Ojeda",
-        "image": "https://ojedaworks.com/assets/alejandro.jpg"
-      },
-      "areaServed": {
-        "@type": "City",
-        "name": "Napa, CA"
-      },
-      "knowsLanguage": [
-        "en",
-        "es"
-      ],
-      "subOrganization": [
-        {
-          "@type": "Organization",
-          "name": "The AO Audit",
-          "alternateName": "Answer Optimization Audit",
-          "url": "https://aoaudit.com/",
-          "@id": "https://aoaudit.com/#org"
-        }
-      ],
-      "email": "alejandro@ojedaworks.com"
+     "@type": "City",
+     "name": "Napa, CA"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://ojedaworks.com/#website",
-      "url": "https://ojedaworks.com/",
-      "name": "Ojeda Works",
-      "publisher": {
-        "@id": "https://ojedaworks.com/#org"
-      }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://ojedaworks.com/es.html#webpage",
-      "url": "https://ojedaworks.com/es.html",
-      "name": "Ojeda Works: Más clientes para tu negocio local | Napa, CA",
-      "description": "¿Tus clientes no te encuentran? Ojeda Works hace el video, el desarrollo web, el contenido y la publicidad que te traen clientes. Napa, CA. En español.",
-      "isPartOf": {
-        "@id": "https://ojedaworks.com/#website"
-      },
-      "about": {
-        "@id": "https://ojedaworks.com/#org"
-      },
-      "inLanguage": "es",
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".hero h1",
-          ".hero .lede"
-        ]
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://ojedaworks.com/es.html#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿Qué es Ojeda Works?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Recibes un solo lugar para lo que trae clientes: video, desarrollo web, contenido y redes, y publicidad. Una sola persona lo hace todo. También incluye una revisión gratis de si Google y la IA pueden leer tu página."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Esto me va a poner en el primer lugar de Google?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No, y ten cuidado con quien te diga que sí. La página de ayuda de Google dice que no hay forma de pedir ni pagar por un mejor lugar en los resultados locales. Dependen sobre todo de qué tan relevante eres, la distancia y qué tan conocido es tu negocio. Nadie te puede prometer un lugar. Lo que recibes es el trabajo que te da una oportunidad real: un sitio claro, un perfil de Google al día y contenido que responde lo que preguntan los clientes. Fuente: Ayuda de Google Business Profile, \"Cómo mejorar tu posición en las búsquedas locales de Google\""
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuál es la relación entre Ojeda Works y Answer Optimization Audit?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El audit es como te enteras si la IA recomienda tu negocio y qué se lo impide. Fue lo primero y ya está funcionando. Ojeda Works es el nombre sobre el audit y sobre el video, la web, el contenido y los anuncios que arreglan lo que el audit encuentra."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Usan reseñas falsas o estadísticas inventadas?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. No hay reseñas fabricadas, ni números inventados, ni credenciales prestadas. Si algo está en este sitio, es verdad y lo puedes comprobar."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué cambia al trabajar con una sola persona en vez de una agencia?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No esperas una cadena de aprobaciones y no explicas tu negocio dos veces. En mi experiencia, eso se traduce en respuestas directas y entregas más rápidas, y un trabajo parejo porque una sola persona tiene todo el panorama. Muchos negocios pequeños terminan pasando de un gerente de cuenta a un diseñador junior y a un freelancer que no se hablan entre sí. Aquí, quien entiende tu negocio es quien lo construye."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Atienden en español?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí, completamente. Puedes escribir en español y te contesta en español la misma persona que hace el trabajo. Tu contenido, tu sitio y tus campañas se escriben en español desde el principio, no los pasamos por un traductor automático."
-          }
-        }
-      ]
+     "@type": "AdministrativeArea",
+     "name": "San Francisco Bay Area"
     }
-  ]
+   ],
+   "knowsLanguage": [
+    "es",
+    "en"
+   ],
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicios de Ojeda Works",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Video",
+       "url": "https://ojedaworks.com/video.html"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Desarrollo web",
+       "url": "https://ojedaworks.com/web-development.html"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Contenido y redes",
+       "url": "https://ojedaworks.com/content-social.html"
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Publicidad",
+       "url": "https://ojedaworks.com/advertising.html"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://ojedaworks.com/es.html#webpage",
+   "url": "https://ojedaworks.com/es.html",
+   "name": "Ojeda Works: Video, Páginas Web, Contenido y Publicidad para Negocios Locales | Napa, CA",
+   "description": "Ojeda Works hace el video, las páginas web, el contenido y la publicidad que ayudan a los negocios locales de Napa y el Bay Area a que los encuentren y les llamen. Una sola persona lo hace todo, en español o en inglés.",
+   "isPartOf": {
+    "@id": "https://ojedaworks.com/#website"
+   },
+   "about": {
+    "@id": "https://ojedaworks.com/#org"
+   },
+   "inLanguage": "es",
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".answer"
+    ]
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://ojedaworks.com/es.html#faq",
+   "inLanguage": "es",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué es Ojeda Works?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Recibes un solo lugar para lo que trae clientes: video, desarrollo web, contenido y redes, y publicidad. Una sola persona lo hace todo. También incluye una revisión gratis de si Google y la IA pueden leer tu página."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Esto me va a poner en el primer lugar de Google?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No, y ten cuidado con quien te diga que sí. La página de ayuda de Google dice que no hay forma de pedir ni pagar por un mejor lugar en los resultados locales. Dependen sobre todo de qué tan relevante eres, la distancia y qué tan conocido es tu negocio. Nadie te puede prometer un lugar. Lo que recibes es el trabajo que te da una oportunidad real: un sitio claro, un perfil de Google al día y contenido que responde lo que preguntan los clientes. Fuente: Ayuda de Google Business Profile, \"Cómo mejorar tu posición en las búsquedas locales de Google\""
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuál es la relación entre Ojeda Works y Answer Optimization Audit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El audit es como te enteras si la IA recomienda tu negocio y qué se lo impide. Fue lo primero y ya está funcionando. Ojeda Works es el nombre sobre el audit y sobre el video, la web, el contenido y los anuncios que arreglan lo que el audit encuentra."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Usan reseñas falsas o estadísticas inventadas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. No hay reseñas fabricadas, ni números inventados, ni credenciales prestadas. Si algo está en este sitio, es verdad y lo puedes comprobar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué cambia al trabajar con una sola persona en vez de una agencia?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No esperas una cadena de aprobaciones y no explicas tu negocio dos veces. En mi experiencia, eso se traduce en respuestas directas y entregas más rápidas, y un trabajo parejo porque una sola persona tiene todo el panorama. Muchos negocios pequeños terminan pasando de un gerente de cuenta a un diseñador junior y a un freelancer que no se hablan entre sí. Aquí, quien entiende tu negocio es quien lo construye."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Atienden en español?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, completamente. Puedes escribir en español y te contesta en español la misma persona que hace el trabajo. Tu contenido, tu sitio y tus campañas se escriben en español desde el principio, no los pasamos por un traductor automático."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Con quién trabaja Ojeda Works?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ojeda Works trabaja con negocios locales de Napa y el Bay Area. Puedes escribir en español o en inglés, y Alejandro Ojeda, la persona que hace el trabajo, te contesta él mismo."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
 <body>
-<a class="skip" href="#main">Saltar al contenido</a>
-<div class="walk-sky" aria-hidden="true"></div>
-<canvas id="walk-canvas" aria-hidden="true"></canvas>
+<button class="menubtn" id="menubtn" aria-expanded="false" aria-controls="menu">Men&uacute;</button>
+<nav class="menu" id="menu" aria-label="Men&uacute; principal">
+  <button class="close" id="menuclose">Cerrar</button>
+  <a href="video.html">Video</a>
+  <a href="web-development.html">Web</a>
+  <a href="content-social.html">Contenido</a>
+  <a href="advertising.html">Publicidad</a>
+  <a href="about.html">Acerca de</a>
+  <a href="contacto.html">Contacto</a>
+  <a href="index.html">English</a>
+</nav>
 
-<header class="site">
-  <div class="wrap">
-    <a class="mark" href="es.html">
-      <span class="word">Ojeda Works</span>
-    </a>
-    <nav class="links">
-      <a href="https://aoaudit.com/es.html" target="_blank" rel="noopener">Answer Optimization Audit</a>
-      <a href="video.html" hreflang="en">Video <span class="small">(EN)</span></a>
-      <a href="web-development.html" hreflang="en">Web <span class="small">(EN)</span></a>
-      <a href="content-social.html" hreflang="en">Contenido <span class="small">(EN)</span></a>
-      <a href="advertising.html" hreflang="en">Publicidad <span class="small">(EN)</span></a>
-      <a href="about.html" hreflang="en">Nosotros <span class="small">(EN)</span></a>
-      <a href="/town/" hreflang="en">Pueblo 3D <span class="small">(EN)</span></a>
-      <a href="contacto.html">Contacto</a>
-      <a href="index.html">English</a>
-    </nav>
+<main>
+<div class="scene">
+  <div class="stage">
+    <div class="frame" aria-hidden="true">
+      <img class="poster" src="assets/hero/drive-poster.jpg?v=20261212" alt="">
+      <video muted playsinline preload="auto"></video>
+      <div class="finale">
+        <img src="assets/hero/valley.jpg" alt="">
+        <img class="west" src="assets/hero/mountains-color.webp" alt="">
+        <img class="east" src="assets/hero/mountains-color.webp" alt="">
+      </div>
+    </div>
+    <div class="lights" aria-hidden="true"></div>
+    <div class="shade" aria-hidden="true"></div>
+    <div class="copy">
+    <h1 id="words"><span>Ojeda</span> <span>Works</span><em class="sr">: video, p&aacute;ginas web, contenido y publicidad para negocios locales de Napa y el Bay Area</em></h1>
+    <div class="gold"><span class="g1">Atenci&oacute;n</span></div>
+    </div>
+    <div class="low">
+    <p class="say">Tu historia, en todas partes.<span class="bl" style="display:inline-block;width:0;height:0"></span></p>
+    <p class="verbs"><span>Captura</span><i>&middot;</i><span>Edita</span><i>&middot;</i><span>Difunde</span></p>
+    </div>
+    <a class="cta" href="contacto.html">Consigue m&aacute;s clientes. Escr&iacute;bele a Alejandro.</a>
+    <p class="sr">Ojeda Works: video, desarrollo web, contenido y redes, y publicidad para negocios locales de Napa y el Bay Area, en espa&ntilde;ol y en ingl&eacute;s.</p>
   </div>
-</header>
-<section class="town-hero" aria-label="Ojeda Works Town (en inglés): camina a Ojeda Works, AO Audit y My Own Hit">
-  <iframe src="/town/?embed=1" title="Ojeda Works Town (en inglés): camina a Ojeda Works, AO Audit y My Own Hit" loading="eager"></iframe>
-  <div class="town-bar"><a class="town-more" href="#after-town">Mira lo que hace Ojeda Works &darr;</a><a class="town-more" href="quien-deberia-hacer-mi-marketing.html">Compara: Ojeda Works vs una agencia &rarr;</a></div>
-</section>
-<section class="scanbox" aria-labelledby="scanbox-h">
-  <div class="wrap">
-    <h2 id="scanbox-h">Escribe tu página web. Mira lo que Google y la IA pueden leer.</h2>
-    <p>Es gratis y tarda como 60 segundos. Corre el escaneo del AO Audit en tu página real y abre tus resultados en otra pestaña (el reporte sale en inglés).</p>
-    <form action="https://aoaudit.com/" method="get" target="_blank" rel="noopener">
-      <input type="hidden" name="from" value="ojedaworks-es">
-      <label for="ow-scan-url">Tu página web<input id="ow-scan-url" name="scan" type="text" inputmode="url" autocomplete="url" placeholder="tunegocio.com" required></label>
-      <label for="ow-scan-biz">Nombre del negocio (opcional)<input id="ow-scan-biz" name="biz" type="text" autocomplete="organization" placeholder="Tu negocio"></label>
-      <button type="submit">Revisar mi página &#8599;</button>
-    </form>
-    <p class="small">El AO Audit es parte de Ojeda Works. <a href="https://aoaudit.com/sample-report.pdf" target="_blank" rel="noopener">Mira un reporte de ejemplo primero</a> (en inglés).</p>
-  </div>
-</section>
-<div class="laptop-intro" id="after-town">
-  <div class="lp-run1" data-station="intro" aria-hidden="true"></div><div class="lp-run2" data-station="fill" aria-hidden="true"></div>
-  <div class="lp-guide">
-    <p class="lp-big">Tus clientes están buscando ahora mismo.</p>
-    <p class="lp-small">Desliza para entrar <span class="lp-arrow">&darr;</span></p>
-  </div>
-  <button class="lp-enter" type="button" aria-label="Entrar"></button>
-  <script>
-  (function () {
-    var g = document.querySelector('.lp-guide'), b = document.querySelector('.lp-enter');
-    function u() {
-      var start = document.getElementById('after-town').offsetTop; /* the town sits above the laptop now */
-      var d = scrollY - start;
-      var k = d < -innerHeight * 0.35 ? 0 : Math.max(0, 1 - Math.max(0, d) / (innerHeight * 0.25));
-      g.style.opacity = k; g.style.visibility = k < 0.02 ? 'hidden' : 'visible';
-      b.style.visibility = k < 0.5 ? 'hidden' : 'visible';
-    }
-    addEventListener('scroll', u, { passive: true }); u();
-    b.addEventListener('click', function () {
-      var a = window.__walk && window.__walk.anchors(), main = document.getElementById('main');
-      var y = a && a.length > 2 ? a[2] : main.getBoundingClientRect().top + scrollY;
-      scrollTo({ top: y, behavior: 'smooth' });
-    });
-  })();
-  </script>
 </div>
 
-<section id="main" class="hero hero-3d" data-station="street">
+<div class="site" id="after">
+<section class="intro" id="que-hacemos" aria-labelledby="h-what-we-do">
+  <div class="wrap rv">
+    <span class="eyebrow">Napa y el Bay Area &middot; Espa&ntilde;ol e ingl&eacute;s</span>
+    <h2 id="h-what-we-do">&iquest;Qu&eacute; hace Ojeda Works?</h2>
+    <p class="answer">Ojeda Works hace el video, las p&aacute;ginas web, el contenido y la publicidad que ayudan a los negocios locales de Napa y el Bay Area a que los encuentren y les llamen. Una sola persona, Alejandro Ojeda, lo hace todo, de principio a fin, en espa&ntilde;ol o en ingl&eacute;s.</p>
+    <p class="lede">Hoy hay gente busc&aacute;ndote. Que te encuentre f&aacute;cil.</p>
+    <p><a class="btn" href="contacto.html">Escr&iacute;bele a Alejandro</a><a class="btn ghost" href="https://aoaudit.com/es.html" target="_blank" rel="noopener">Revisi&oacute;n gratis de tu p&aacute;gina</a></p>
+  </div>
+</section>
+
+<section class="tint" id="resumen" aria-labelledby="h-glance">
+  <div class="wrap rv">
+    <h2 id="h-glance">Ojeda Works en resumen</h2>
+    <dl class="glance">
+      <div><dt>Negocio</dt><dd>Ojeda Works</dd></div>
+      <div><dt>Ubicaci&oacute;n</dt><dd>Napa, CA</dd></div>
+      <div><dt>Atiende a</dt><dd>Negocios locales de Napa y el Bay Area</dd></div>
+      <div><dt>Servicios</dt><dd>Video, desarrollo web, contenido y redes, publicidad</dd></div>
+      <div><dt>Idiomas</dt><dd>Espa&ntilde;ol e ingl&eacute;s</dd></div>
+      <div><dt>A cargo</dt><dd>Alejandro Ojeda</dd></div>
+      <div><dt>Revisi&oacute;n gratis</dt><dd><a href="https://aoaudit.com/es.html" target="_blank" rel="noopener">Answer Optimization Audit (aoaudit.com)</a></dd></div>
+      <div><dt>Contacto</dt><dd><a href="mailto:alejandro@ojedaworks.com">alejandro@ojedaworks.com</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="servicios" aria-labelledby="h-services">
   <div class="wrap">
-    <div>
-      <span class="eyebrow">Para negocios locales en Napa y el Bay Area. En español o en inglés.</span>
-      <h1>Si los clientes no te encuentran, le llaman a otro.</h1>
-      <p class="lede">Recibes los videos, la página web, las publicaciones y los anuncios para que te encuentren y te llamen. Una sola persona lo hace todo.</p>
-      <p>
-        <a class="btn primary" href="https://aoaudit.com/es.html" target="_blank" rel="noopener">Mira lo que Google y la IA ven en tu página. Gratis.</a>
-        <a class="btn ghost" href="contacto.html">Escríbele a Alejandro</a>
-        <a class="btn ghost" href="/town/">Recorre nuestro pueblo en 3D (en inglés)</a>
-      </p>
-      <p class="small hero-small">Como 60 segundos. ¿No tienes página? Escríbele a Alejandro.</p>
-      <p class="small hero-honest">También nos revisamos a nosotros mismos: la IA todavía no nombra a Ojeda Works (20 de oct. de 2026). Hacemos el mismo trabajo que haríamos para ti, y lo actualizamos cada mes.</p>
-    </div>
-    <div id="hero-stage">
-      <div class="hero-fallback"></div>
-      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+    <h2 id="h-services" class="rv">&iquest;Qu&eacute; servicios ofrece Ojeda Works?</h2>
+    <p class="answer rv">Ojeda Works ofrece cuatro servicios: video, desarrollo web, contenido y redes, y publicidad. Empieza por lo que m&aacute;s te urge. Una sola persona hace el trabajo, en espa&ntilde;ol o en ingl&eacute;s.</p>
+    <div class="grid">
+      <a class="card rv" href="video.html"><span class="tag">Video</span><h3>&iquest;Qu&eacute; recibo con el video?</h3><p>La gente pasa de largo frente a negocios como el tuyo. Recibes video que les da una raz&oacute;n para parar, acordarse de ti y llamar.</p><span class="more">Ver video (p&aacute;gina en ingl&eacute;s) &rarr;</span></a>
+      <a class="card rv" href="web-development.html"><span class="tag">Web</span><h3>&iquest;Qu&eacute; recibo con el desarrollo web?</h3><p>Tu sitio existe pero los clientes no entienden qu&eacute; haces. Recibes un sitio claro para la gente, y que Google y la IA pueden leer con claridad.</p><span class="more">Ver desarrollo web (p&aacute;gina en ingl&eacute;s) &rarr;</span></a>
+      <a class="card rv" href="content-social.html"><span class="tag">Contenido</span><h3>&iquest;Qu&eacute; recibo con contenido y redes?</h3><p>Las publicaciones que nadie ve no traen a nadie. Recibes publicaciones que responden lo que tus clientes de verdad preguntan.</p><span class="more">Ver contenido (p&aacute;gina en ingl&eacute;s) &rarr;</span></a>
+      <a class="card rv" href="advertising.html"><span class="tag">Publicidad</span><h3>&iquest;Qu&eacute; recibo con la publicidad?</h3><p>La gente pregunta y aparece alguien m&aacute;s. Recibes anuncios frente a la persona que pregunta, justo cuando pregunta.</p><span class="more">Ver publicidad (p&aacute;gina en ingl&eacute;s) &rarr;</span></a>
     </div>
   </div>
 </section>
 
-<section class="car-promo" aria-labelledby="car-promo-h" data-station="car">
+<section class="tint steps" id="como-funciona" aria-labelledby="h-how">
   <div class="wrap">
-    <div class="card">
-      <a class="thumb" href="videos-de-carros.html">
-        <img src="assets/video/car-video-sample-poster.jpg" alt="Ver el video de muestra: una troca color arena con luces en el techo, sobre fondo negro" width="720" height="1280" decoding="async">
-        <span class="play" aria-hidden="true"></span>
-      </a>
-      <div class="body">
-        <span class="tag">Nuevo &middot; Lotes de autos</span>
-        <h2 id="car-promo-h">Un carro que lleva tiempo parado es dinero que no se mueve.</h2>
-        <p>La gente pasa de largo. Tú recibes un video corto que les da una razón para parar y preguntar. El video de tu primer carro es gratis.</p>
-      </div>
-      <p class="cta"><a class="btn primary" href="videos-de-carros.html">Que se paren a ver mi carro</a></p>
+    <h2 id="h-how" class="rv">&iquest;C&oacute;mo es trabajar con Ojeda Works?</h2>
+    <p class="answer rv">Mandas un correo, me cuentas qu&eacute; no est&aacute; funcionando, y la misma persona lo construye y lo entrega. No hay formulario ni gerente de cuenta.</p>
+    <div class="grid">
+      <div class="card rv"><span class="num">1</span><h3>Mandas un correo.</h3><p>Le llega directo a Alejandro, la persona que hace el trabajo. Sin formulario, sin gerente de cuenta.</p></div>
+      <div class="card rv"><span class="num">2</span><h3>Me cuentas qu&eacute; no est&aacute; funcionando.</h3><p>Te digo claro qu&eacute; est&aacute; fallando, antes de construir nada.</p></div>
+      <div class="card rv"><span class="num">3</span><h3>Lo recibes hecho y entregado.</h3><p>La misma persona lo hace de principio a fin, y t&uacute; explicas tu negocio una sola vez.</p></div>
     </div>
   </div>
 </section>
 
-<section class="walk-svc-sec">
+<section id="herramientas" aria-labelledby="h-tools">
   <div class="wrap">
-    <h2 data-station="found">Lo que recibes</h2>
-    <p class="lede">Empieza por lo que más te urge. Una sola persona hace el trabajo, en español o en inglés.</p>
-    <div class="grid grid-2 walk-svc">
-      <a class="card" data-station="video" href="video.html" hreflang="en">
-        <span class="tag">Video</span>
-        <h3>Video</h3>
-        <p>La gente pasa de largo frente a negocios como el tuyo. Recibes video que les da una razón para parar, acordarse de ti y llamar.</p>
-        <p class="small">Página en inglés.</p>
-      </a>
-      <a class="card" data-station="web" href="web-development.html" hreflang="en">
-        <span class="tag">Web</span>
-        <h3>Desarrollo Web</h3>
-        <p>Tu sitio existe pero los clientes no entienden qué haces. Recibes un sitio claro para la gente, y que Google y la IA pueden leer con claridad.</p>
-        <p class="small">Página en inglés.</p>
-      </a>
-      <a class="card" data-station="content" href="content-social.html" hreflang="en">
-        <span class="tag">Contenido</span>
-        <h3>Contenido y Redes</h3>
-        <p>Las publicaciones que nadie ve no traen a nadie. Recibes publicaciones que responden lo que tus clientes de verdad preguntan.</p>
-        <p class="small">Página en inglés.</p>
-      </a>
-      <a class="card" data-station="ads" href="advertising.html" hreflang="en">
-        <span class="tag">Publicidad</span>
-        <h3>Publicidad</h3>
-        <p>La gente pregunta y aparece alguien más. Recibes anuncios frente a la persona que pregunta, justo cuando pregunta.</p>
-        <p class="small">Página en inglés.</p>
-      </a>
+    <h2 id="h-tools" class="rv">&iquest;Hay herramientas gratis para negocios locales?</h2>
+    <p class="answer rv">S&iacute;. Ojeda Works tiene tres herramientas gratis: una para calcular tu presupuesto de marketing, otra para calcular cu&aacute;nto cuesta un sitio web y un generador de cartel con c&oacute;digo QR para rese&ntilde;as. Funcionan en tu navegador, no piden correo y nada de lo que escribas se env&iacute;a a ning&uacute;n lado.</p>
+    <div class="grid">
+      <a class="card rv" href="marketing-budget-calculator.html"><h3>Presupuesto de marketing</h3><p>&iquest;No sabes cu&aacute;nto gastar? Recibes rangos de presupuesto honestos seg&uacute;n tus ventas y tu meta, y cu&aacute;ntos clientes al mes tiene que traerte para recuperar lo que inviertes.</p><span class="more">Usar la herramienta (p&aacute;gina en ingl&eacute;s) &rarr;</span></a>
+      <a class="card rv" href="website-cost-calculator.html"><h3>Costo del sitio web</h3><p>&iquest;Te da miedo que te salgan con un precio loco? Ves cu&aacute;nto cuesta de verdad un sitio, hecho por ti, por un freelancer o por una agencia, desde una p&aacute;gina hasta una tienda en l&iacute;nea.</p><span class="more">Usar la herramienta (p&aacute;gina en ingl&eacute;s) &rarr;</span></a>
+      <a class="card rv" href="codigo-qr-para-resenas-de-google.html"><h3>C&oacute;digo QR para rese&ntilde;as</h3><p>&iquest;Tus clientes contentos se van sin dejar rese&ntilde;a? Recibes un cartel para imprimir con "escanea y d&eacute;janos tu rese&ntilde;a" para el mostrador. Sin registro, sin marca de agua.</p><span class="more">Hacer el cartel &rarr;</span></a>
     </div>
-    <p class="songs-line" data-station="songs">También: canciones personalizadas para cumpleaños y bodas de <a href="/cancion-personalizada.html">Ojeda Works</a>.</p>
+    <p class="rv" style="margin-top:1.5rem">&iquest;No sabes qui&eacute;n deber&iacute;a hacer tu marketing? <a href="quien-deberia-hacer-mi-marketing.html">Compara tus opciones lado a lado &rarr;</a></p>
+    <p class="rv">&iquest;Tienes otro problema? <a href="guias.html">Mira todas las gu&iacute;as gratis, por tema &rarr;</a></p>
   </div>
 </section>
 
-<section class="tint" data-station="audit">
-  <div class="wrap">
+<section class="tint" id="revision-ia" aria-labelledby="h-check">
+  <div class="wrap rv">
     <span class="eyebrow">Lo sabes en como 60 segundos</span>
-    <h2>Cuando alguien le pregunta a la IA a quién llamar, ¿puede leer tu página?</h2>
-    <p class="lede">Pones tu página y tu correo, y en como 60 segundos recibes gratis tu resultado de lo que Google y la IA pueden leer en tu página, más tu lista de qué arreglar por correo. Más dos pruebas rápidas en ChatGPT que haces tú para ver si te nombra.</p>
-    <p><a class="btn primary" href="https://aoaudit.com/es.html" target="_blank" rel="noopener">Revisa mi página. Gratis.</a></p>
-    <div class="card" style="margin-top:2rem">
-      <span class="tag">La prueba honesta</span>
-      <h3>Corrimos nuestro propio audit sobre nosotros mismos.</h3>
-      <p>El 13 de octubre de 2026, preguntamos qué sabe la IA sobre un negocio de Napa con seis semanas de vida llamado Ojeda Works, y la respuesta honesta fue: todavía nada. 0 menciones en 3 revisiones; cuatro servicios nacionales nombrados en nuestro lugar. Ese es el punto de partida real en el que están muchos negocios &mdash; y es exactamente lo que el audit te muestra del tuyo, sin endulzar nada. Publicamos nuestro propio resultado porque ese es el estándar al que se somete tu reporte.</p>
-      <p class="small" style="margin-top:.75rem">Revisado el 20 de octubre de 2026: 0 menciones en 4 revisiones &middot; se revisa cada mes</p>
-    </div>
+    <h2 id="h-check">&iquest;Puede la IA leer mi p&aacute;gina web?</h2>
+    <p class="answer">Lo sabes gratis en como 60 segundos. Pones tu p&aacute;gina y tu correo, y recibes tu resultado de lo que Google y la IA pueden leer en tu p&aacute;gina, m&aacute;s tu lista de qu&eacute; arreglar por correo.</p>
+    <p><a class="btn" href="https://aoaudit.com/es.html" target="_blank" rel="noopener">Revisa mi p&aacute;gina. Gratis.</a></p>
   </div>
 </section>
 
-<section data-station="steps">
-  <div class="wrap">
-    <h2>Cómo funciona: sin formularios ni vueltas</h2>
-    <div class="grid">
-      <div class="card">
-        <span class="tag">01</span>
-        <h3>Mandas un correo.</h3>
-        <p>Le llega directo a Alejandro, la persona que hace el trabajo. Sin formulario, sin gerente de cuenta.</p>
-      </div>
-      <div class="card">
-        <span class="tag">02</span>
-        <h3>Me cuentas qué no está funcionando.</h3>
-        <p>Te digo claro qué está fallando, antes de construir nada.</p>
-      </div>
-      <div class="card">
-        <span class="tag">03</span>
-        <h3>Lo recibes hecho y entregado.</h3>
-        <p>La misma persona lo hace de principio a fin, y tú explicas tu negocio una sola vez.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section data-station="tools">
-  <div class="wrap">
-    <h2>Herramientas gratis. Sin correo, sin trampa.</h2>
-    <p class="lede">¿No sabes cuánto gastar ni cuál es un precio justo? Úsalas en tu navegador. Nada de lo que escribas se envía a ningún lado.</p>
-    <div class="grid">
-      <a class="card" href="marketing-budget-calculator.html" hreflang="en">
-        <h3>Presupuesto de marketing</h3>
-        <p>¿No sabes cuánto gastar? Recibes rangos de presupuesto honestos según tus ventas y tu meta, y cuántos clientes al mes tiene que traerte para recuperar lo que inviertes.</p>
-        <p class="small">Página en inglés.</p>
-      </a>
-      <a class="card" href="website-cost-calculator.html" hreflang="en">
-        <h3>Costo del sitio web</h3>
-        <p>¿Te da miedo que te salgan con un precio loco? Ves cuánto cuesta de verdad un sitio, hecho por ti, por un freelancer o por una agencia, desde una página hasta una tienda en línea.</p>
-        <p class="small">Página en inglés.</p>
-      </a>
-      <a class="card" href="codigo-qr-para-resenas-de-google.html">
-        <h3>Código QR para reseñas</h3>
-        <p>¿Tus clientes contentos se van sin dejar reseña? Recibes un cartel para imprimir con "escanea y déjanos tu reseña" para el mostrador. Sin registro, sin marca de agua.</p>
-      </a>
-    </div>
-    <p>¿No sabes quién debería hacer tu marketing? <a href="quien-deberia-hacer-mi-marketing.html">Compara tus opciones lado a lado &rarr;</a></p>
-    <p>¿Tienes otro problema? <a href="guias.html">Mira todas las guías gratis, por tema &rarr;</a></p>
-  </div>
-</section>
-
-<section class="tint" data-station="faq">
-  <div class="wrap">
-    <h2>Preguntas frecuentes</h2>
-    <div class="grid" style="grid-template-columns:1fr">
-      <div class="card">
-        <h3>¿Qué es Ojeda Works?</h3>
-        <p>Recibes un solo lugar para lo que trae clientes: video, desarrollo web, contenido y redes, y publicidad. Una sola persona lo hace todo. También incluye una revisión gratis de si Google y la IA pueden leer tu página.</p>
-      </div>
-      <div class="card">
-        <h3>¿Esto me va a poner en el primer lugar de Google?</h3>
-        <p>No, y ten cuidado con quien te diga que sí. La página de ayuda de Google dice que no hay forma de pedir ni pagar por un mejor lugar en los resultados locales. Dependen sobre todo de qué tan relevante eres, la distancia y qué tan conocido es tu negocio. Nadie te puede prometer un lugar. Lo que recibes es el trabajo que te da una oportunidad real: un sitio claro, un perfil de Google al día y contenido que responde lo que preguntan los clientes.</p>
-        <p class="small" style="margin-top:.75rem">Fuente: <a href="https://support.google.com/business/answer/7091" target="_blank" rel="noopener">Ayuda de Google Business Profile, "Cómo mejorar tu posición en las búsquedas locales de Google"</a></p>
-      </div>
-      <div class="card">
-        <h3>¿Cuál es la relación entre Ojeda Works y Answer Optimization Audit?</h3>
-        <p>El audit es como te enteras si la IA recomienda tu negocio y qué se lo impide. Fue lo primero y ya está funcionando. Ojeda Works es el nombre sobre el audit y sobre el video, la web, el contenido y los anuncios que arreglan lo que el audit encuentra.</p>
-      </div>
-      <div class="card">
-        <h3>¿Usan reseñas falsas o estadísticas inventadas?</h3>
-        <p>No. No hay reseñas fabricadas, ni números inventados, ni credenciales prestadas. Si algo está en este sitio, es verdad y lo puedes comprobar.</p>
-      </div>
-      <div class="card">
-        <h3>¿Qué cambia al trabajar con una sola persona en vez de una agencia?</h3>
-        <p>No esperas una cadena de aprobaciones y no explicas tu negocio dos veces. En mi experiencia, eso se traduce en respuestas directas y entregas más rápidas, y un trabajo parejo porque una sola persona tiene todo el panorama. Muchos negocios pequeños terminan pasando de un gerente de cuenta a un diseñador junior y a un freelancer que no se hablan entre sí. Aquí, quien entiende tu negocio es quien lo construye.</p>
-      </div>
-      <div class="card">
-        <h3>¿Atienden en español?</h3>
-        <p>Sí, completamente. Puedes escribir en español y te contesta en español la misma persona que hace el trabajo. Tu contenido, tu sitio y tus campañas se escriben en español desde el principio, no los pasamos por un traductor automático.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="founder" data-station="door">
+<section id="quien" aria-labelledby="h-about">
   <div class="wrap founder-grid">
-    <div>
-      <h2>Una sola persona hace tu trabajo y contesta tu correo.</h2>
-      <p class="lede">Sin pasarte de mano en mano. Sin explicar tu negocio dos veces. Cuando escribes, te contesta Alejandro Ojeda.</p>
-      <p><a href="about.html" hreflang="en">Conoce a Alejandro (EN) &rarr;</a></p>
+    <div class="rv">
+      <h2 id="h-about">&iquest;Qui&eacute;n hace el trabajo en Ojeda Works?</h2>
+      <p class="answer">Alejandro Ojeda hace el trabajo y contesta tu correo &eacute;l mismo. Sin pasarte de mano en mano, y sin explicar tu negocio dos veces.</p>
+      <p><a href="about.html">Conoce a Alejandro (p&aacute;gina en ingl&eacute;s) &rarr;</a></p>
     </div>
-    <figure class="founder-photo">
-      <img src="assets/alejandro.jpg" alt="Alejandro Ojeda" width="480" height="659" loading="lazy">
-    </figure>
+    <figure class="founder-photo rv"><img src="assets/alejandro.jpg" alt="Alejandro Ojeda, fundador de Ojeda Works en Napa, CA" width="480" height="659" loading="lazy"></figure>
   </div>
 </section>
 
-<section data-station="open">
+<section class="tint" id="preguntas" aria-labelledby="h-faq">
   <div class="wrap">
-    <h2>Hoy hay gente buscándote. Que te encuentre fácil.</h2>
-    <p class="lede">Empieza con la revisión gratis. O manda un correo y Alejandro te contesta él mismo.</p>
-    <p>
-      <a class="btn primary" href="https://aoaudit.com/es.html" target="_blank" rel="noopener">Mira lo que Google y la IA ven en tu página. Gratis.</a>
-      <a class="btn ghost" href="contacto.html">Escríbele a Alejandro</a>
-    </p>
+    <h2 id="h-faq" class="rv">Preguntas frecuentes</h2>
+    <div class="rv" style="margin-top:1.5rem">
+<div class="qa"><h3>¿Qué es Ojeda Works?</h3><div class="ans"><p>Recibes un solo lugar para lo que trae clientes: video, desarrollo web, contenido y redes, y publicidad. Una sola persona lo hace todo. También incluye una revisión gratis de si Google y la IA pueden leer tu página.</p></div></div>
+<div class="qa"><h3>¿Esto me va a poner en el primer lugar de Google?</h3><div class="ans"><p>No, y ten cuidado con quien te diga que sí. La página de ayuda de Google dice que no hay forma de pedir ni pagar por un mejor lugar en los resultados locales. Dependen sobre todo de qué tan relevante eres, la distancia y qué tan conocido es tu negocio. Nadie te puede prometer un lugar. Lo que recibes es el trabajo que te da una oportunidad real: un sitio claro, un perfil de Google al día y contenido que responde lo que preguntan los clientes.</p>
+        <p class="src">Fuente: <a href="https://support.google.com/business/answer/7091" target="_blank" rel="noopener">Ayuda de Google Business Profile, "Cómo mejorar tu posición en las búsquedas locales de Google"</a></p></div></div>
+<div class="qa"><h3>¿Cuál es la relación entre Ojeda Works y Answer Optimization Audit?</h3><div class="ans"><p>El audit es como te enteras si la IA recomienda tu negocio y qué se lo impide. Fue lo primero y ya está funcionando. Ojeda Works es el nombre sobre el audit y sobre el video, la web, el contenido y los anuncios que arreglan lo que el audit encuentra.</p></div></div>
+<div class="qa"><h3>¿Usan reseñas falsas o estadísticas inventadas?</h3><div class="ans"><p>No. No hay reseñas fabricadas, ni números inventados, ni credenciales prestadas. Si algo está en este sitio, es verdad y lo puedes comprobar.</p></div></div>
+<div class="qa"><h3>¿Qué cambia al trabajar con una sola persona en vez de una agencia?</h3><div class="ans"><p>No esperas una cadena de aprobaciones y no explicas tu negocio dos veces. En mi experiencia, eso se traduce en respuestas directas y entregas más rápidas, y un trabajo parejo porque una sola persona tiene todo el panorama. Muchos negocios pequeños terminan pasando de un gerente de cuenta a un diseñador junior y a un freelancer que no se hablan entre sí. Aquí, quien entiende tu negocio es quien lo construye.</p></div></div>
+<div class="qa"><h3>¿Atienden en español?</h3><div class="ans"><p>Sí, completamente. Puedes escribir en español y te contesta en español la misma persona que hace el trabajo. Tu contenido, tu sitio y tus campañas se escriben en español desde el principio, no los pasamos por un traductor automático.</p></div></div>
+<div class="qa"><h3>¿Con quién trabaja Ojeda Works?</h3><div class="ans"><p>Ojeda Works trabaja con negocios locales de Napa y el Bay Area. Puedes escribir en español o en inglés, y Alejandro Ojeda, la persona que hace el trabajo, te contesta él mismo.</p></div></div>
+    </div>
   </div>
 </section>
 
-<section class="tint">
-  <div class="wrap">
-    <p class="small">Artículos en español: <a href="cuanto-cuesta-una-pagina-web.html">¿Cuánto cuesta una página web?</a> &middot; <a href="cuanto-cuesta-la-publicidad-en-google.html">¿Cuánto cuesta la publicidad en Google?</a> &middot; <a href="marketing-para-dentistas.html">Marketing para dentistas</a> &middot; <a href="como-conseguir-clientes-para-mi-taller-mecanico.html">Clientes para mi taller mecánico</a> &middot; <a href="como-pedir-resenas-a-los-clientes.html">Cómo pedir reseñas a los clientes</a> &middot; <a href="codigo-qr-para-resenas-de-google.html">Código QR para reseñas (herramienta gratis)</a> &middot; <a href="videos-de-carros.html">Videos de carros para lotes (nuevo)</a> &middot; <a href="cancion-personalizada.html">Canción personalizada (nuevo)</a> &middot; <a href="cuanto-cuesta-la-publicidad-en-facebook.html">Publicidad en Facebook</a> &middot; <a href="cuanto-cuesta-un-logo.html">¿Cuánto cuesta un logo?</a> &middot; <a href="cuanto-cuesta-un-video-promocional.html">¿Cuánto cuesta un video promocional?</a> &middot; <a href="como-anunciar-mi-negocio-en-google.html">Cómo anunciar mi negocio en Google</a> &middot; <a href="como-poner-mi-negocio-en-google-maps.html">Mi negocio en Google Maps</a> &middot; <a href="como-conseguir-mas-clientes.html">Cómo conseguir más clientes</a> &middot; <a href="como-hacer-crecer-mi-negocio.html">Cómo hacer crecer mi negocio</a> &middot; <a href="como-vender-mas-en-mi-negocio.html">Cómo vender más</a> &middot; <a href="como-atraer-clientes-a-mi-restaurante.html">Atraer clientes a mi restaurante</a> &middot; <a href="como-promocionar-mi-negocio-en-instagram.html">Promocionar mi negocio en Instagram</a> &middot; <a href="como-crear-una-pagina-de-facebook-para-mi-negocio.html">Página de Facebook para mi negocio</a> &middot; <a href="redes-sociales-para-negocios.html">Redes sociales para negocios</a> &middot; <a href="publicidad-para-negocios-pequenos.html">Publicidad para negocios pequeños</a> &middot; <a href="marketing-inmobiliario.html">Marketing inmobiliario</a> &middot; <a href="crear-videos-para-mi-negocio.html">Crear videos para mi negocio</a> &middot; <a href="whatsapp-business-para-mi-negocio.html">WhatsApp Business</a> &middot; <a href="ideas-para-vender-en-navidad.html">Ideas para vender en Navidad</a> &middot; <a href="index.html">English version</a></p>
+<section class="final" id="contacto" aria-labelledby="h-start">
+  <div class="wrap rv">
+    <h2 id="h-start">&iquest;C&oacute;mo empiezo?</h2>
+    <p class="answer">Manda un correo a alejandro@ojedaworks.com. Alejandro te contesta &eacute;l mismo, y recibes una respuesta clara de qu&eacute; no est&aacute; funcionando antes de construir nada.</p>
+    <p><a class="btn" href="contacto.html">Escr&iacute;bele a Alejandro</a><a class="btn ghost" href="https://aoaudit.com/es.html" target="_blank" rel="noopener">Revisi&oacute;n gratis de tu p&aacute;gina</a></p>
   </div>
 </section>
 
-<footer class="site">
+<footer>
   <div class="wrap">
     <div>&copy; 2026 Ojeda Works. Napa, CA.</div>
-    <div><a href="mailto:alejandro@ojedaworks.com">alejandro@ojedaworks.com</a> &middot; <a href="https://aoaudit.com" target="_blank" rel="noopener">aoaudit.com</a> &middot; <a href="/town/">Recorre nuestro pueblo en 3D</a> &middot; <a href="privacidad.html">Privacidad</a> &middot; <a href="terminos.html">Términos</a> &middot; <a href="guias.html">Guías</a></div>
+    <div><a href="mailto:alejandro@ojedaworks.com">alejandro@ojedaworks.com</a> &middot; <a href="guias.html">Gu&iacute;as</a> &middot; <a href="privacidad.html">Privacidad</a> &middot; <a href="terminos.html">T&eacute;rminos</a> &middot; <a href="index.html">English</a></div>
   </div>
 </footer>
+</div>
+</main>
+<script>
+(function(){
+  var stage = document.querySelector('.stage'), scene = document.querySelector('.scene'), frame = document.querySelector('.frame');
+  var copy = document.querySelector('.copy'), low = document.querySelector('.low'), gold = document.querySelector('.gold'), dropFrom = 300, say = document.querySelector('.say'), g1 = document.querySelector('.g1'), second = document.querySelector('.second'), cta = document.querySelector('.cta');
+  var video = frame.querySelector('video'), poster = frame.querySelector('.poster');
+  var finale = frame.querySelector('.finale'), west = finale.querySelector('.west'), east = finale.querySelector('.east');
+  var calm = matchMedia('(prefers-reduced-motion: reduce)').matches, length = 0, now = 0, last = 0;
+  /* while a thumb is moving the page, the decorations hold still so the video and mountains get the whole phone */
+  var scrollTimer = 0;
+  addEventListener('scroll', function(){ document.body.classList.add('scrolling'); clearTimeout(scrollTimer); scrollTimer = setTimeout(function(){ document.body.classList.remove('scrolling'); }, 220); }, { passive: true });
+  function clamp(v){ return Math.max(0, Math.min(1, v)); }
+  function progress(){ return calm ? 0 : clamp(-scene.getBoundingClientRect().top / (scene.offsetHeight - innerHeight)); }
 
+  /* the scroll is the play head: down drives into the valley, up backs out */
+  if (!calm) {
+    video.style.opacity = 0;
+    video.addEventListener('loadeddata', function(){ length = video.duration; video.style.opacity = 1; poster.style.visibility = 'hidden'; });
+    /* load the whole clip first so scrubbing never waits on the network */
+    fetch('assets/hero/drive.mp4?v=20261212').then(function(r){ if (!r.ok) throw r.status; return r.blob(); }).then(function(b){
+      video.src = URL.createObjectURL(b); video.load();
+      var go = video.play(); if (go) go.then(function(){ video.pause(); }, function(){});
+    }).catch(function(e){ console.error('video did not load', e); });
+  }
 
-<script type="module">
-if (document.documentElement.classList.contains('walk')) {
-  // after first paint + idle, same pattern as the old hero; the CSS night sky covers the wait
-  await new Promise(r => 'requestIdleCallback' in window ? requestIdleCallback(r, {timeout: 1500}) : setTimeout(r, 200));
-  try {
-    const [{ startWalk }, { buildOjedaWorks, POSES }] = await Promise.all([
-      import('./assets/walk3d/walk-engine.js?v=20261024a'), import('./assets/walk3d/scene-ojedaworks.js?v=20261021')]);
-    const els = [...document.querySelectorAll('[data-station]')];
-    await startWalk({
-      canvas: document.getElementById('walk-canvas'),
-      stations: els.map(el => ({ el, cam: [0, 0, 0], look: [0, 0, 0] })),
-      build: buildOjedaWorks,
-      shift: 0.42,   // desktop: object sits ~71% across, clear of the text panel
-      onReady: () => document.documentElement.classList.add('walk-live'),
-      onFail: e => console.warn('walk-through off:', e)
-    });
-  } catch (e) { console.warn('walk-through off:', e); /* night-sky CSS stays; page still reads fine */ }
-} else if (!matchMedia('(prefers-reduced-motion: reduce)').matches && matchMedia('(min-width: 761px)').matches) {
-  try {
-    // let critical content render/settle first; the hero glow fallback covers the wait
-    await new Promise(r => 'requestIdleCallback' in window ? requestIdleCallback(r, {timeout: 1500}) : setTimeout(r, 200));
-    const THREE = await import('https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js');
-    const canvas = document.getElementById('hero-canvas');
-    const stage = document.getElementById('hero-stage');
-    const renderer = new THREE.WebGLRenderer({canvas, alpha: true, antialias: true});
-    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-    const scene = new THREE.Scene();
-    const cam = new THREE.PerspectiveCamera(45, 1, 0.1, 100);
-    cam.position.set(0, 0, 8.8);
-
-    const mat = new THREE.MeshStandardMaterial({
-      color: 0xc7bbff, metalness: 0.5, roughness: 0.22,
-      emissive: 0x8f6bff, emissiveIntensity: 0.8
-    });
-    const oShape = new THREE.Shape();
-    oShape.absarc(0, 0, 1.72, 0, Math.PI * 2, false);
-    const oHole = new THREE.Path();
-    oHole.absarc(0, 0, 1.14, 0, Math.PI * 2, true);
-    oShape.holes.push(oHole);
-    const oGeo = new THREE.ExtrudeGeometry(oShape, {
-      depth: 0.55, bevelEnabled: true, bevelThickness: 0.09,
-      bevelSize: 0.09, bevelSegments: 3, curveSegments: 72
-    });
-    oGeo.translate(0, 0, -0.275);
-    const oMesh = new THREE.Mesh(oGeo, mat);
-    oMesh.position.set(-1.55, 0.3, 0);
-    scene.add(oMesh);
-    const wGroup = new THREE.Group();
-    const bar = () => new THREE.Mesh(new THREE.BoxGeometry(0.5, 2.7, 0.55), mat);
-    const tilt = 0.36;
-    const mk = (xc) => {
-      const l = bar(); l.rotation.z =  tilt; l.position.set(xc - 0.47, 0, 0);
-      const r = bar(); r.rotation.z = -tilt; r.position.set(xc + 0.47, 0, 0);
-      wGroup.add(l, r);
-    };
-    mk(-0.62); mk(0.62);
-    wGroup.position.set(1.7, -0.2, 0);
-    scene.add(wGroup);
-
-    const rings = [
-      { r: 3.45, tube: 0.022, c: 0xff2ea6, tx: 1.25, tz: 0.2,  sp: 0.00028 },
-      { r: 3.85, tube: 0.016, c: 0x2ee6ff, tx: 1.05, tz: -0.5, sp: -0.00021 },
-      { r: 3.15, tube: 0.014, c: 0x8f6bff, tx: 1.45, tz: 0.9,  sp: 0.00016 }
-    ].map(cfg => {
-      const m = new THREE.Mesh(
-        new THREE.TorusGeometry(cfg.r, cfg.tube, 12, 160),
-        new THREE.MeshBasicMaterial({ color: cfg.c, transparent: true, opacity: 0.75,
-          blending: THREE.AdditiveBlending, depthWrite: false })
-      );
-      m.rotation.x = cfg.tx; m.rotation.z = cfg.tz;
-      m.userData.sp = cfg.sp;
-      scene.add(m); return m;
-    });
-
-    const shards = [];
-    for (let i = 0; i < 6; i++) {
-      const e = new THREE.LineSegments(
-        new THREE.EdgesGeometry(new THREE.BoxGeometry(0.22, 0.22, 0.22)),
-        new THREE.LineBasicMaterial({ color: 0x6d5bd0, transparent: true, opacity: 0.5 })
-      );
-      e.position.set((Math.random()-0.5)*7, (Math.random()-0.5)*4.5, -1 - Math.random()*2);
-      e.userData = { rx: (Math.random()-0.5)*0.0006, ry: (Math.random()-0.5)*0.0006 };
-      scene.add(e); shards.push(e);
+  function layout(){
+    var vw = stage.clientWidth, vh = stage.clientHeight, portrait = vw / vh < 1;
+    document.body.classList.toggle('portrait', portrait);
+    var h = portrait ? vh * .8 : Math.max(vh, vw * 9 / 16), w = h * 16 / 9;
+    frame.style.width = w + 'px'; frame.style.height = h + 'px';
+    frame.style.left = (vw - w) / 2 + 'px'; frame.style.top = (vh - h) + 'px';
+    /* YOUR STORY, EVERYWHERE. stands right on the horizon fringe of the finish picture (about 37% down it) */
+    var hy = (vh - h) + h * .37;
+    /* the letters stand on the horizon: find where the baseline falls inside the line and put that on the fringe */
+    low.style.top = '0px';
+    var sayBox = say.getBoundingClientRect(), base = say.querySelector('.bl').getBoundingClientRect().bottom - sayBox.top;
+    var sayTop = hy - base;
+    low.style.top = sayTop + 'px';
+    copy.style.transform = 'none'; copy.style.top = '0px';
+    var ch = copy.offsetHeight, g = parseFloat(getComputedStyle(copy).rowGap) || 0;
+    var s = Math.min(1, (sayTop - vh * .03) / (ch + g));
+    var top = sayTop - (ch + g) * s;
+    copy.style.top = top + 'px'; copy.style.transform = 'scale(' + s + ')';
+    dropFrom = top + (gold.offsetTop + gold.offsetHeight) * s + 40;
+    /* at the very start the name sits near the middle of the screen, then climbs to its place as you scroll */
+    var wd = document.getElementById('words'); wd.style.translate = '0px 0px';
+    var wr = wd.getBoundingClientRect(), sr = stage.getBoundingClientRect();
+    nameShift = calm ? 0 : Math.max(0, (vh * .33 - ((wr.top + wr.bottom) / 2 - sr.top)) / s);
+    draw(true);
+  }
+  var lastP = -1, lastGray = '', nameShift = 0, nameEl = document.getElementById('words');
+  function draw(force){
+    var vh = stage.clientHeight, p = progress();
+    if (!force && p === lastP) return; lastP = p;
+    /* from the top of the climb, the mountains slide down and apart and the whole valley opens up */
+    finale.style.opacity = clamp((p - .66) / .05);
+    var rise = clamp(p / .5); rise = rise * rise * (3 - 2 * rise); nameEl.style.translate = '0px ' + (nameShift * (1 - rise)) + 'px';
+    var k = clamp((p - .72) / .24); k = k * k * (3 - 2 * k);
+    var far = frame.classList.contains('portrait') || document.body.classList.contains('portrait') ? 1.9 : 1;
+    var gv = Math.round((1 - clamp((p - .70) / .14)) * 40) / 40, hue = gv >= 1 ? 'grayscale(1)' : gv <= 0 ? 'none' : 'grayscale(' + gv + ')';
+    if (hue !== lastGray) { lastGray = hue; west.style.filter = east.style.filter = hue; }
+    west.style.transform = 'translate(' + (-52 * far * k) + '%,' + (7 * far * k) + '%) scale(' + (1 + .22 * k) + ')';
+    east.style.transform = 'translate(' + (52 * far * k) + '%,' + (7 * far * k) + '%) scale(' + (1 + .22 * k) + ')';
+    /* as the mountains clear, ATTENTION slides in from the left edge and CONNECT from the right */
+    var gk = calm ? 1 : clamp((p - .74) / .16); gk = 1 - Math.pow(1 - gk, 3);
+    var run = stage.clientWidth * 1.1;
+    g1.style.opacity = gk ? 1 : 0;
+    g1.style.transform = 'translateY(' + (-(1 - gk) * dropFrom) + 'px)';
+    var sk = calm ? 1 : clamp((p - .84) / .1); say.style.opacity = sk; say.style.transform = 'translateY(' + (1 - sk) * vh * .03 + 'px)';
+    var vk = calm ? 1 : clamp((p - .88) / .08); document.querySelector('.verbs').style.opacity = vk;
+    var a = calm ? 1 : clamp((p - .91) / .09);
+    cta.style.opacity = a; cta.style.visibility = a ? 'visible' : 'hidden';
+  }
+  function tick(t){
+    var step = 1 - Math.pow(.84, Math.min(250, t - last) / 16.7); last = t;
+    if (length) {
+      now += (clamp(progress() / .66) * (length - .05) - now) * step;   /* glide, so a jerky scroll still plays smoothly */
+      if (!video.seeking && Math.abs(video.currentTime - now) > .02) { if (video.fastSeek) video.fastSeek(now); else video.currentTime = now; }
     }
-
-    const pCount = 420;
-    const pPos = new Float32Array(pCount * 3);
-    for (let i = 0; i < pCount; i++) {
-      pPos[i*3]   = (Math.random() - 0.5) * 22;
-      pPos[i*3+1] = (Math.random() - 0.5) * 14;
-      pPos[i*3+2] = -2 - Math.random() * 8;
-    }
-    const pGeo = new THREE.BufferGeometry();
-    pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
-    const particles = new THREE.Points(pGeo, new THREE.PointsMaterial({
-      color: 0xb9a5f5, size: 0.05, transparent: true, opacity: 0.7,
-      blending: THREE.AdditiveBlending, depthWrite: false
-    }));
-    scene.add(particles);
-
-    const orbiters = [
-      { c: 0xff5a1f, r: 3.1, sp: 0.00045, ph: 0,    sz: 0.09 },
-      { c: 0x9d7bff, r: 3.7, sp: -0.0003, ph: 2.1,  sz: 0.07 },
-      { c: 0xffffff, r: 2.6, sp: 0.00062, ph: 4.2,  sz: 0.05 }
-    ].map(o => {
-      const m = new THREE.Mesh(
-        new THREE.SphereGeometry(o.sz, 16, 16),
-        new THREE.MeshBasicMaterial({ color: o.c })
-      );
-      m.userData = o; scene.add(m); return m;
-    });
-
-    await document.fonts.load('700 96px Sifonn').catch(() => {});
-    const wordSprite = (text) => {
-      const c = document.createElement('canvas');
-      c.width = 512; c.height = 144;
-      const g = c.getContext('2d');
-      g.font = "700 92px Sifonn, 'Bricolage Grotesque', sans-serif";
-      g.textAlign = 'center'; g.textBaseline = 'middle';
-      g.shadowColor = 'rgba(159,123,255,0.9)'; g.shadowBlur = 22;
-      g.fillStyle = '#efeaff';
-      g.fillText(text, 256, 76);
-      const tex = new THREE.CanvasTexture(c);
-      const s = new THREE.Sprite(new THREE.SpriteMaterial({
-        map: tex, transparent: true, depthTest: true
-      }));
-      s.scale.set(2.6, 0.73, 1);
-      scene.add(s); return s;
-    };
-    const ojeda = wordSprite('Ojeda');
-    const works = wordSprite('Works');
-
-    scene.add(new THREE.AmbientLight(0xb9a5f5, 0.55));
-    const l1 = new THREE.PointLight(0x9d7bff, 130); l1.position.set(4, 3, 4); scene.add(l1);
-    const l2 = new THREE.PointLight(0xff7a9e, 80); l2.position.set(-4, -2, 3); scene.add(l2);
-    const l3 = new THREE.PointLight(0xffffff, 60); l3.position.set(0, 4, -3); scene.add(l3);
-
-    let mx = 0, my = 0;
-    addEventListener('pointermove', e => {
-      mx = (e.clientX / innerWidth - 0.5) * 0.6;
-      my = (e.clientY / innerHeight - 0.5) * 0.4;
-    }, {passive: true});
-
-    function size() {
-      const r = stage.getBoundingClientRect();
-      const w = Math.max(r.width, 1), h = Math.max(r.height, 1);
-      renderer.setSize(w, h, false);
-      cam.aspect = w / h; cam.updateProjectionMatrix();
-    }
-    size(); addEventListener('resize', size);
-
-    document.querySelector('.hero-fallback').style.display = 'none';
-    renderer.setAnimationLoop(t => {
-      oMesh.rotation.y = Math.sin(t * 0.0004) * 0.55 + mx;
-      oMesh.rotation.x = Math.sin(t * 0.00027) * 0.22 + my;
-      oMesh.position.y = 0.35 + Math.sin(t * 0.0006) * 0.22;
-      wGroup.rotation.y = -Math.sin(t * 0.00034) * 0.5 - mx * 0.7;
-      wGroup.rotation.x = Math.cos(t * 0.0003) * 0.16 + my * 0.5;
-      wGroup.position.y = -0.25 + Math.cos(t * 0.0005) * 0.2;
-      particles.rotation.y = t * 0.00002;
-      particles.position.y = Math.sin(t * 0.0002) * 0.3;
-      for (const m of orbiters) {
-        const o = m.userData, a = t * o.sp + o.ph;
-        m.position.set(Math.cos(a) * o.r, Math.sin(a * 1.3) * 1.6, Math.sin(a) * 1.2);
-      }
-      for (const r of rings) r.rotation.y = t * r.userData.sp;
-      for (const s of shards) { s.rotation.x += s.userData.rx * 16; s.rotation.y += s.userData.ry * 16; }
-      const a1 = t * 0.00016;
-      ojeda.position.set(Math.cos(a1) * 2.7, Math.sin(a1 * 0.8) * 1.0 + 0.4, Math.sin(a1) * 2.4);
-      ojeda.material.opacity = 0.45 + 0.55 * ((Math.sin(a1) + 1) / 2);
-      const a2 = -t * 0.00013 + 2.6;
-      works.position.set(Math.cos(a2) * 2.9, Math.sin(a2 * 0.9) * 1.1 - 0.4, Math.sin(a2) * 2.6);
-      works.material.opacity = 0.45 + 0.55 * ((Math.sin(a2) + 1) / 2);
-      renderer.render(scene, cam);
-    });
-  } catch (e) { /* WebGL or CDN unavailable: CSS glow fallback stays visible */ }
-}
+    draw(); requestAnimationFrame(tick);
+  }
+  addEventListener('resize', layout);
+  if (calm) scene.style.height = '100vh';
+  layout();
+  if (!calm) requestAnimationFrame(tick);
+})();
 </script>
 
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var b = document.getElementById('menubtn'), m = document.getElementById('menu'), c = document.getElementById('menuclose');
+  function setMenu(o){ m.classList.toggle('open', o); b.setAttribute('aria-expanded', o); document.body.style.overflow = o ? 'hidden' : ''; if (o) c.focus(); else b.focus(); }
+  b.addEventListener('click', function(){ setMenu(true); });
+  c.addEventListener('click', function(){ setMenu(false); });
+  m.addEventListener('click', function(e){ if (e.target.tagName === 'A') setMenu(false); });
+  addEventListener('keydown', function(e){ if (e.key === 'Escape' && m.classList.contains('open')) setMenu(false); });
+  var els = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(x){ if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+    els.forEach(function(el){ io.observe(el); });
+  } else els.forEach(function(el){ el.classList.add('in'); });
+})();
+</script>
 </body>
 </html>
