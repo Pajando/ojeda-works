@@ -108,7 +108,7 @@ html.embed .chip p { display: none; }
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 (function () {
-  // The three sites. Copy comes from each site's own title/description (checked 2026-10-24).
+  // The two sites. Copy comes from each site's own title/description (checked 2026-10-24).
   const SITES = {
     ow: { name: 'Ojeda Works', kick: 'Main office', url: 'https://ojedaworks.com/#main', host: 'ojedaworks.com', cta: 'See what Ojeda Works does ↗', color: '#5b21e0',
           desc: "Customers can't find you? Ojeda Works makes the video, web development, content and advertising that get local businesses found and called.",
@@ -134,11 +134,11 @@ html.embed .chip p { display: none; }
     ui.innerHTML = '<div class="fallback"><p style="margin:0 0 8px">' + msg + '</p>' +
       Object.values(SITES).map(s => '<p style="margin:4px 0"><a href="' + s.url + '" target="_blank" rel="noopener">' + s.name + '</a> · ' + s.host + '</p>').join('') + '</div>';
   }
-  if (!window.THREE) { fallback("The 3D town couldn't load here. The three sites:"); return; }
+  if (!window.THREE) { fallback("The 3D town couldn't load here. The two sites:"); return; }
 
   let renderer;
   try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); }
-  catch (e) { fallback("This browser can't show 3D. The three sites:"); return; }
+  catch (e) { fallback("This browser can't show 3D. The two sites:"); return; }
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
